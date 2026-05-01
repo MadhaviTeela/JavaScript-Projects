@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clip Path</title>
+  <style>
+    .parent{
+      height: 500px;
+      width:500px;
+      background: url('imagesfolder/bg.jpg');
+      background-size: 500px 500px;
+      margin : auto;
+      /* clip-path: circle(50%); */
+      clip-path: polygon(75% 0%, 100% 50%, 75% 100%, 0% 100%, 25% 50%, 0% 0%);
+    }
+  </style>
+</head>
+<body>
+   <div class="parent">
+
+   </div>
+</body>
+</html>

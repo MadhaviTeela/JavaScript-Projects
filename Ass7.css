@@ -1,0 +1,120 @@
+body {
+
+    align-items: center;
+
+}
+
+h2 {
+    color: navy;
+    font-family: cursive;
+    text-align: center;
+    background-color: azure;
+}
+
+h3 {
+    color: darkblue;
+    font-family: fantasy;
+    font-weight: lighter;
+    background-color: lightgray;
+}
+
+h4 {
+    font-style: italic;
+    color: darkslategray;
+    text-decoration: overline;
+}
+
+.a {
+    width: 150px;
+    height: 150px;
+    background-color: darkviolet;
+    transform: rotate(30deg);
+    margin: 30px;
+    padding: 5px;
+    text-align: center;
+    font-size: larger;
+}
+
+.box {
+    width: 100px;
+    height: 100px;
+
+    background-color: crimson;
+    /* transform: translate(50px) rotate(45deg) scale(1.2); */
+    margin: 25px;
+    transform: skew(30deg, 20deg);
+    transition: width 2s, height 2s, transform 2s;
+}
+
+#word {
+    background-color: aqua;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin-left: 25%;
+
+}
+
+.box:hover {
+    width: 150px;
+    height: 150px;
+    transform: translate(120px, 20px) skew(30deg) rotate(-80deg);
+}
+
+#circle {
+    background-color: deeppink;
+    border-radius: 50%;
+    height: 150px;
+    width: 200px;
+}
+
+#circle:hover {
+    transform: scale(0.5, 1.2);
+}
+
+.b {
+    width: 100px;
+    height: 100px;
+    background-color: darkviolet;
+    border: 2px solid black;
+    transform: skewX(30deg) skewY(50deg);
+    margin: 30px;
+    padding: 5px;
+    text-align: center;
+    font-size: larger;
+}
+
+.r,
+.rs,
+.rectangle {
+    width: 200px;
+    height: 100px;
+    background-color: gold;
+}
+
+.rs {
+    background-color: lightcoral;
+}
+
+.r:hover {
+    transform: scale3d(1, 1.5, 2.5);
+    box-shadow: 2px 2px 0px 3px blueviolet;
+}
+
+.rs:hover {
+    background-color: lime;
+    transform: translate3d(20px, 25px, 10px) skew(70deg);
+    box-shadow: 2px 2px 0px 3px black;
+}
+
+.rectangle:hover {
+    background-image: linear-gradient(to bottom left, pink, #8a2be2, white);
+    transform: rotateX(-80deg) rotateY(30deg) rotateZ(10deg) translate(100px, 300px);
+}
+
+.matrix {
+    width: 120px;
+    height: 100px;
+    background-image: linear-gradient(to top left, black, white, blue);
+    transform: matrix(1, -0.3, 0, 1, 0, 0);
+}

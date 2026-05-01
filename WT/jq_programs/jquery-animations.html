@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Animations</title>
+  <script src="jquery/jquery.js"></script>
+  <!-- <script src="jquery/jquery.js"></script> -->
+  <style>
+    .d1{
+      width: 100px;
+      height: 100px;
+      background-color: purple;
+      position: relative;
+    }
+  </style>
+</head>
+<body>
+  <button id="ml">Move left</button>
+  <button id="mr">Move Right</button>
+  <button id="ma">Move around</button>
+  <!-- <button id="ml">Move left</button> -->
+
+  <div class="d1"></div>
+  <script>
+     $(document).ready(function(){
+      // $('#mr').click(function(){
+      //   $('#d1').animate({left:500,height:150,width:150,opacity:0.5},5000,function(){
+      //     alert('Animation Completed');
+      //   });
+      // });
+      $('#mr').click(function(){
+        $('.d1').animate({left:'500px',height:150,width:150,opacity:0.5},5000);
+      });
+      $('#ml').click(function(){
+        $('.d1').animate({left:0,height:150,width:50,opacity:0.5},5000);
+      });
+      $('#ma').click(function(){
+        var b = $('.d1');
+        b.animate({left:'300px',backgroundColor:'orange'},3000);
+        b.animate({top:'300px'},5000);
+        b.animate({left:'0',top:'300px'},4000);
+        b.animate({left:'0',top:'0'},1000,function(){
+          alert('Move around is completed');
+        });
+      })
+     });
+  </script>
+</body>
+</html>

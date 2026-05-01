@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Foldit&family=Lobster&family=Pacifico&family=Permanent+Marker&family=Playfair&family=Playfair+Display:ital,wght@1,700&family=Rubik+Puddles&family=Satisfy&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            text-decoration: none;
+            box-sizing: border-box;
+            text-decoration: none;
+            font-family: Playfair;
+        }
+
+        body {
+            width: 100%;
+        }
+
+        .nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            position: fixed;
+            width: 100%;
+            background: #E3E6F3;
+            padding: 20px 80px;
+            box-shadow: 0 5px 15px black;
+
+
+
+        }
+
+
+
+        .navigation {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .navigation li {
+            list-style-type: none;
+            position: relative;
+            padding: 0 20px;
+        }
+
+        .navigation li a {
+            text-decoration: none;
+            font-size: 20px;
+            font-weight: bold;
+            color: black;
+            transition: 0.3s ease;
+
+        }
+
+        li a:hover,
+        li a.active {
+
+            color: crimson;
+
+
+        }
+
+        .navigation li a.active::after,
+        .navigation li a:hover::after {
+            content: "";
+            width: 30%;
+            height: 2px;
+            background: crimson;
+            position: absolute;
+            bottom: -4px;
+            left: 20px;
+
+        }
+
+        .scrollbar {
+            padding-top: 100px;
+            min-height: auto;
+
+            display: flex;
+            overflow-x: auto;
+            overflow: auto;
+
+        }
+
+        .scrollbar::-webkit-scrollbar {
+            width: 0;
+        }
+
+        .scrollbar .item {
+            min-width: 100%;
+
+            line-height: 140px;
+            text-align: center;
+            margin-right: 2px;
+            object-fit: contain;
+        }
+
+        .main .grid {
+            display: grid;
+            grid-template-columns: auto auto auto auto auto ;
+            grid-column-gap: 20px;
+            grid-row-gap: 20px;
+        }
+
+        .grid img,.furnbelow .col1 img,.furnbelow .col2 img{
+            border-radius: 5px;
+        }
+
+        .grid img:hover,.furnbelow .col1 img:hover,.furnbelow .col2 img:hover {
+            filter: drop-shadow(8px 8px 10px gray) opacity(60%);
+
+        }
+
+        .furniture h3 {
+            padding: 5px 15px;
+            font-family: Playfair;
+
+        }
+
+        .furniture {
+            align-items: center;
+            width: 95%;
+            margin: auto;
+            border: 1px solid gray;
+            border-radius: 10px;
+            padding: 25px 15px;
+            /* margin-left: 10px; */
+            box-shadow: 20px 20px 34px rgba(0, 0, 0, 0.03);
+
+
+        }
+
+        .furniture h3 span ,.col2 h3 span{
+            color: forestgreen;
+            font-size: 15px;
+            font-family: Pacifico;
+            padding-left: 5%;
+        }
+
+        .furniture h3 #per {
+            color: blue;
+            padding-left: 0.5%;
+            padding-right: 0.5%;
+        }
+
+        .main {
+            text-align: center;
+        }
+        .furnbelow{
+            /* width: 95%; */
+            margin: auto;
+            display: flex;
+            gap:5px;
+            padding: 30px 30px;
+           
+        }
+
+        .furnbelow .col1,.furnbelow .col2,.furnbelow .col3 {
+            width: 31%;
+            height: 430px;
+            border: 1px solid black;
+            border-radius: 10px;
+        
+        
+
+        }
+        .furnbelow .col1:hover,.furnbelow .col2:hover,.furnbelow .col3:hover{
+            background-color:azure;
+        }
+        .furnbelow .row {
+            display: flex;
+            gap:5px;
+        }
+
+        .furnbelow .row .div1 {
+            display: grid;
+            grid-template-columns: auto;
+            grid-row-gap: 3px;
+            padding-left: 3%;
+
+
+        }
+        .col2 .row2{
+            display: grid;
+            grid-template-columns: auto auto;
+            grid-row-gap: 3px;
+
+        }
+        .features{
+            text-align: center;
+            padding: 80px 80px;
+        
+        }
+        .features .pro-container{
+            display: flex;
+            justify-content: space-between;
+            padding-top: 20px;
+            flex-wrap: wrap;
+        }
+        .features .pro1{
+            width: 23%;
+            min-width: 250px;
+            padding:10px 12px;
+            border:1px solid #cce7d0;
+            border-radius: 25px;
+            cursor: pointer;
+            box-shadow: 20px 20px 30px rgba(0,0,0,0.02);
+            margin: 15px 0;
+            transition: 0.3s ease;
+            
+
+        }
+        .features .pro1:hover{
+            box-shadow: 20px 20px 30px rgba(0,0,0,0.02);
+        }
+        .features .pro1 img{
+            width: 100%;
+            border-radius: 20px;
+        }
+        .features .pro1 .exp{
+            text-align: start;
+            padding: 10px 0;
+
+        }
+        .features .pro1 .exp span{
+            color:green;
+            font-size:12px;
+        }
+        .features .pro1 .exp h5{
+            padding-top:7px;
+            font-size:14px;
+            color: #1a1a1a;
+            
+        }
+        .features .pro1 .exp .star{
+            font-size: 12px;
+            color: rgb(206,194,19);
+        }
+        .features .pro1 .exp  h4{
+            padding-top:7px;
+            font-size:15px;
+            font-weight:700;
+            color: #088178;
+        }
+        /* .features .pro1 .cart{
+            width: 40px;
+            height: 40px;
+            border-radius: 50px;
+            background-color: #e8f6ea;
+            padding-left: 30%;
+    
+        
+            
+
+        } */
+        .features h2{
+            font-family: Playfair;
+            font-size:50px;
+         
+
+
+        }
+        .banner{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            margin:40px 0;
+            align-items: center;
+            text-align: center;
+            background-image: url(images/d1.jpg);
+            width: 100%;
+            height: 40vh;
+            background-size: cover;
+            background-position: center;
+        }
+        .banner h4{
+            color: white;
+            font-size: 30px;
+            padding:10px;
+            
+        }
+        .banner h1 span{
+            color:red;
+            
+        }
+        button.normal{
+            font-size: 14px;
+            font-weight: 600;
+            padding:15px 30px;
+            color: black;
+            background-color: white;
+            border-radius: 4px;
+            cursor: pointer;
+            border:none;
+            outline:none;
+            transition:0.2s;
+        }
+        .banner button:hover{
+            background-color: #088178;
+            color: #fff;
+        }
+        footer{
+            padding:40px 80px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 100px;
+            /* padding-left: 20%; */
+
+        }
+        footer img{
+            margin-bottom: 30px;
+        }
+        footer p{
+            font-size: 13px;
+            margin: 0 0 8px 0;
+        }
+        footer h4{
+            font-size: 20px;
+            padding-bottom: 20px;
+
+        }
+        footer h4:hover{
+            font-size:25px;
+            color: crimson;
+            
+        }
+        footer a{
+            font-size: 13px;
+            text-decoration: none;
+            color: #222;
+            margin-bottom: 10px;
+        }
+        footer .follow{
+            margin-top:20px;
+        }
+
+        footer .column{
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            margin-bottom: 20px;
+        }
+        footer .column i{
+            cursor: pointer;
+            padding-right: 4px;
+            color: #465b52;
+        }
+        .copy{
+            text-align: center;
+            font-size: 15px;
+            width: 100%;
+        }
+        .hero{
+            
+            padding: 200px 80px;
+            width: 100%;
+            height:70vh;
+            background-image: url("images/ab3.jpg");
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            padding-top: 200px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            text-align: center;
+            padding: 14px;
+        }
+        .hero h2,.hero p{
+            color: #fff;
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 50px;
+        }
+        .hero p{
+            font-size: 40px;
+        }
+        .aboutdetails{
+            padding: 40px 80px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+        .aboutdetails .fe-box{
+            width: 180px;
+            text-align: center;
+            padding: 25px 15px;
+            box-shadow:20px 20px 34px rgba(0,0,0,0.3);
+            border: 1px solid #cce760;
+            border-radius: 4px;
+            margin: 15px 0;;
+
+        }
+        .aboutdetails .fe-box:hover{
+            box-shadow:10px 10px 34px rgba(0,0,0,0.3);
+            transform:scale(1em);
+
+        }
+        .aboutdetails .fe-box h5{
+            display: inline-block;
+            padding: 9px 8px 6px 8px;
+            line-height: 1;
+            border-radius: 4px;
+            color:#088178;
+            background-color:#fddde4 ;
+        }
+        .aboutdetails .fe-box:nth-child(2) h5{
+            background-color: #cdebbc;
+         }
+         .aboutdetails .fe-box:nth-child(3) h5{
+            background-color: #d1e8f2;
+         }
+         .aboutdetails .fe-box:nth-child(4) h5{
+            background-color: #cdd4f8;
+         }
+         .aboutdetails .fe-box:nth-child(5) h5{
+            background-color: #f6dbf6;
+         }
+         .map{
+            padding: 40px 80px;
+            display: flex;
+            align-items: center;
+         }
+         .map div h2{
+            color:crimson;
+            background-color: #cdd4f8;
+            text-align: center;
+            font-size: 30px;
+            font-family: Lobster;
+
+         }
+         .map div p{
+            font-family: Satisfy;
+            
+         }
+         .map img{
+            width: 50%;
+            height: auto;
+            padding-left: 40px;
+
+         }
+        .ser{
+            text-align: center;
+            font-family: 'Pacifico';
+            font-size: 50px;
+            color: maroon;
+            text-decoration: overline;
+         }
+        
+        /* .hero .aboutheader{
+            background-image: url("images/d2.jpg");
+        } */
+       
+        
+        /* .logo {
+            margin: 20px;
+            padding: 0px;
+            padding-right: 0%;
+            padding-left: 0;
+            margin-left: 80px;
+
+        } */
+    </style>
+</head>
+
+<body>
+    <section class="nav">
+
+
+        <img class="logo" src="images/vectorlogo.jpg" alt="logo" height="35px" width="100px">
+        <div>
+
+            <ul class="navigation">
+                <li><a href="major3.html">Home</a></li>
+                <li><a href="shop.html">shop</a></li>
+                <li><a class="active"  href="#">About</a></li>
+                <li><a href="sign.html">signin</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="cart.html"><i class="fas fa-shopping-cart"></i> <span class="ca">Cart</span></a></li>
+            </ul>
+        </div>
+    </section>
+   
+   <section class="hero" class="aboutheader">
+      
+      <h2>#Know Us</h2>
+      <p>Read all case studies about our products!</p>
+      
+
+   </section><br><br>
+   <h1 class="ser">Our Services</h1>
+   <section class="aboutdetails">
+    
+    <div class="fe-box">
+        <img src="images/freeship2.jpg" alt="" width="100px">
+        <h5>Free Shipping</h5>
+    </div>
+    <div class="fe-box">
+        <img src="images/online.jpg" alt="" width="100px" height="100px">
+        <h5>Online Order</h5>
+    </div>
+    <div class="fe-box">
+        <img src="images/save.jpg" alt="" width="100px" height="100px">
+        <h5>Save Money</h5>
+    </div>
+    <div class="fe-box">
+        <img src="images/promo.jpg" alt="" width="100px" height="100px">
+        <h5>Promotions</h5>
+    </div>
+    <div class="fe-box">
+        <img src="images/best.jpg" alt="" width="100px" height="100px">
+        <h5>Happy Sell</h5>
+    </div>
+   </section>
+   
+       <section class="map">
+        <div>
+            <marquee scrollamount="5" direction="right"> <h2 bgcolor="#ccc">About Us</h2></marquee>
+            <p>Amazon.com is an ecommerce platform that sells many product lines, including media (books, movies, music, and software), apparel, baby products, consumer electronics, beauty products, gourmet food, groceries, health and personal care products, industrial & scientific supplies, kitchen items, jewelry, watches, lawn and garden items, musical instruments, sporting goods, tools, automotive items, toys and games, and farm supplies and consulting services. Amazon websites are country-specific (for example, amazon.com for the U.S. and amazon.fr for France), though some offer international shipping.</p>
+        </div>
+        <img src="images/map.jpg" alt="">
+       </section>         
+               
+      <hr> 
+    <footer>
+        <div class="column">
+            <img src="images/amazon5.jpg" alt="" height="100px" width="100px">
+            <h4>Contact</h4>
+            <p><strong>Address: </strong>562 Wellington Road,San Francisco</p>
+            <p><strong>Phone: </strong>1234567890,987654321</p>
+            
+
+
+        </div>
+        <div class="column">
+            <h4>About</h4>
+            <a href="#">About us</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms and Conditions</a>
+            <a href="#">Contact us</a>
+            <a href="#">Other Info</a>
+
+        </div>
+        <div class="column">
+            <h4>My Account</h4>
+            <a href="#">Sign in</a>
+            <a href="#">View Account</a>
+            <a href="#">My Wishlist</a>
+            <a href="#">Track My Order</a>
+            <a href="#">Help</a>
+
+        </div>
+        <div class="column install">
+            <h4>Install App</h4>
+            <p>From App Store or Google Play</p>
+            <div class="follow">
+                <h4>Follow Us</h4>
+                <div class="icon">
+                    <i class="fab fa-facebook-f"></i>
+                    <i class="fab fa-twitter"></i>
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-youtube"></i>
+                </div>
+            </div>
+    
+
+        </div>
+        
+    </footer>
+    <hr>
+    
+</body>
+
+</html>

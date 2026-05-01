@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="mediaqueries.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+  <nav id="desktop-nav">
+    <div class="logo">
+      <img src="images/logo.png" alt="">
+    <p>Mad</p>
+  </div>
+    <div>
+      <ul class="nav-links">
+        <li><a href="#profile" class="active">Home</a></li>
+         <li><a href="#about" class="active">About</a></li>
+         <li><a href="#skills" class="active">Skills</a></li>
+         <li><a href="#projects" >Projects</a></li>
+         <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+  <nav id="hamburger-nav">
+    <div class="logo">
+      <img src="images/logo.png" alt="">
+      <p>Mad</p>
+    </div>
+   <div class="hamburger-menu">
+     <div class="hamburger-icon" onclick="toggleMenu()">
+       <span></span>
+       <span></span>
+       <span></span>
+     </div>
+     <div class="menu-links">
+      <ul>
+      <li><a href="#profile" onclick="toggleMenu()">Home</a></li>
+      <li><a href="#about" onclick="toggleMenu()">About</a></li>
+      <li><a href="#skills" onclick="toggleMenu()">Skills</a></li>
+      <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
+      <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+      
+    </ul>
+     </div>
+   </div>
+  </nav>
+  <section id="profile">
+    <div class="section-pic-container">
+      <img src="images/mine.jpg" class="image"/>
+    </div>
+    <div class="section-text">
+      <p class="section-text-p1">Hello,I'm</p>
+      <h1 class="title">Madhavi Teela</h1>
+      <p class="section-text-p2">Frontend Developer</p>
+      <div class="btn-container">
+        <button class="btn btn-color-2" onclick="window.open('')">Download CV</button>
+        <button class="btn btn-color-1" onclick="location.href='./#context'">Contact info</button>
+      </div>
+      <div id="socials-container">
+        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-pinterest"></i></a>
+      </div>
+    </div>
+    
+      <!-- <i class="fa-solid fa-angle-down icon arrow" onclick="location.href='./#about'"></i> -->
+  
+  </section>
+  <section id="about">
+    <p class="section-text-p1">Get To Know More</p>
+    <h1 class="title">About Me</h1>
+    <div class="section-container">
+      <div class="section-pic-container">
+        <img src="images/mine.jpg" alt="Profile pic" class="about-pic">
+      </div>
+      <div class="about-details-container">
+        <div class="about-containers">
+          <div class="details-container">
+            <i class="fa-solid fa-user icon exp-icon"></i>
+            <h3>Experience</h3>
+            <p>2+ years <br/>Full Stack Development</p>
+          </div>
+          <div class="details-container">
+            <i class="fa-regular fa-address-card icon edu-icon"></i>
+            <h3>Education</h3>
+            <p>B.Sc. Bachelors Degree <br/>M.Sc. Masters Degree</p>
+          </div>
+        </div>
+        <div class="text-container">
+          <p>oiuytr kjhgf bjj oiuyb nhy cdeertyuiop[ bgtgb fgrtgb bgtyukm cdfrtyuk bvfgrtyokjn wertyu sdfghjk fgrttjk dfghjk sdfghj sdfghjkl bgty njuijn juytrfg jytr bghyjn uytg styu oiuytgt</p>
+        </div>
+      </div>
+    </div>
+    
+      <i class="fa-solid fa-angle-down icon arrow" onclick="location.href='./#skills'"></i>
+    
+
+  </section>
+  <section id="skills">
+    <p class="section-text-p1">Explore My</p>
+    <h1 class="title">Skills</h1>
+    <div class="skills-details-container">
+      <div class="about-containers">
+        <div class="details-container">
+          <h2 class="skill-sub-title">Frontend Development</h2>
+          <div class="article-container">
+            <article>
+              <i class="fa-solid fa-circle-check"></i>
+              <div>
+                <h1>HTML</h1>
+                <p>Experienced</p>
+              </div>
+            </article>
+            <article>
+              <i class="fa-solid fa-circle-check"></i>
+              <div>
+                <h1>CSS</h1>
+                <p>Experienced</p>
+              </div>
+            </article>
+            <article>
+              <i class="fa-solid fa-circle-check"></i>
+              <div>
+                <h1>SASS</h1>
+                <p>Intermediate</p>
+              </div>
+            </article>
+            <article>
+              <i class="fa-solid fa-circle-check"></i>
+              <div>
+                <h1>Javascript</h1>
+                <p>Experienced</p>
+              </div>
+            </article>
+            <article>
+              <i class="fa-solid fa-circle-check"></i>
+              <div>
+                <h1>TypeScript</h1>
+                <p>Basic</p>
+              </div>
+            </article>
+            <article>
+              <i class="fa-solid fa-circle-check"></i>
+              <div>
+                <h1>Material UI</h1>
+                <p>Basic</p>
+              </div>
+            </article>
+          </div>
+        </div>
+        <div class="details-container">
+          <h2 class="skill-sub-title">Backend Development</h2>
+          <div class="article-container">
+            <article>
+              <i class="fa-solid fa-circle-check"></i>
+              <div>
+                <h1>Postgre SQL</h1>
+                <p>Experienced</p>
+              </div>
+            </article>
+            <article>
+              <i class="fa-solid fa-circle-check"></i>
+              <div>
+                <h1>Node JS</h1>
+                <p>Experienced</p>
+              </div>
+            </article>
+            <article>
+              <i class="fa-solid fa-circle-check"></i>
+              <div>
+                <h1>Express JS</h1>
+                <p>Intermediate</p>
+              </div>
+            </article>
+            <article>
+              <i class="fa-solid fa-circle-check"></i>
+              <div>
+                <h1>Git</h1>
+                <p>Experienced</p>
+              </div>
+            </article>
+            <article>
+              <i class="fa-solid fa-circle-check"></i>
+              <div>
+                <h1>TypeScript</h1>
+                <p>Basic</p>
+              </div>
+            </article>
+            <article>
+              <i class="fa-solid fa-circle-check"></i>
+              <div>
+                <h1>Material UI</h1>
+                <p>Basic</p>
+              </div>
+            </article>
+          </div>  
+        </div>
+        </div>
+      </div>
+      
+        <i class="fa-solid fa-angle-down icon arrow" onclick="location.href='./#projects'"></i>
+      
+      
+      
+  </section>
+ <section id="projects">
+  <p class="section-text-p1">Browse my Recent</p>
+  <h1 class="title">Projects</h1>
+  <div class="skills-details-container">
+    <div class="about-containers">
+    <div class="details-container color-container">
+      <div class="article-container effect">
+        <img src="images/project1.png" alt="Project-1 Image" class="project-img">
+        <div class="overlay">
+          <div class="text">Hello World</div>
+        </div>
+      </div>
+      <h2 class="skill-sub-title project-title">Project One</h2>
+      <div class="btn-container">
+        <button class="btn btn-color-2 project-btn" onclick="location.href='https://gthub.com/'">GitHub</button>
+        <button class="btn btn-color-2 project-btn" onclick="location.href='https://gthub.com/'">GitHub</button>
+      </div>
+    </div>
+    <div class="details-container color-container">
+      <div class="article-container effect">
+        <img src="images/project1.png" alt="Project-1 Image" class="project-img">
+        <div class="overlay">
+          <div class="text">Hello World</div>
+        </div>
+      </div>
+      <h2 class="skill-sub-title project-title">Project Two</h2>
+      <div class="btn-container">
+        <button class="btn btn-color-2 project-btn" onclick="location.href='https://gthub.com/'">GitHub</button>
+        <button class="btn btn-color-2 project-btn" onclick="location.href='https://gthub.com/'">GitHub</button>
+      </div>
+    </div>
+    <div class="details-container color-container">
+      <div class="article-container effect">
+        <img src="images/project1.png" alt="Project-1 Image" class="project-img">
+        <div class="overlay">
+          <div class="text">Hello World</div>
+        </div>
+      </div>
+      <h2 class="skill-sub-title project-title">Project Three</h2>
+      <div class="btn-container">
+        <button class="btn btn-color-2 project-btn" onclick="location.href='https://gthub.com/'">GitHub</button>
+        <button class="btn btn-color-2 project-btn" onclick="location.href='https://gthub.com/'">GitHub</button>
+      </div>
+    </div>
+  </div>
+  </div> 
+  <i class="fa-solid fa-angle-down icon arrow" onclick="location.href='./#contact'"></i>
+</section>
+<section id="contact">
+  <p class="section-text-p1">Get in Touch</p>
+  <h1 class="title">Contact Me</h1>
+  <div class="contact-info-upper-container">
+    <div class="contact-info-container">
+      <i class="fa-solid fa-envelope icon email-icon"></i>
+      <p><a href="mailto:examplemail@gmail.com">Example@gmail.com</a></p>
+    </div>
+    <div class="contact-info-container">
+      <i class="fa-brands fa-linkedin icon contact-icon"></i>
+      <p><a href="https://www.linkedin.com/profile">LinkedIN</a></p>
+    </div>
+  </div>
+</section>
+<footer>
+  <nav>
+    <div class="nav-links-container">
+      <ul class="nav-links">
+        <li><a href="#profile">Home</a></li>
+         <li><a href="#about">About</a></li>
+         <li><a href="#skills">Skills</a></li>
+         <li><a href="#projects">Projects</a></li>
+         <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+  <p>Copyright &#169; 2024 Mad All Rights Reserved</p>
+</footer>
+  <script src="web.js"></script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WT LAB-07</title>
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <style>
+    .first-div{
+      background-color: mediumorchid;
+      height: 100px;
+      width: 100px;
+      color: white;
+      margin:auto;
+      line-height: 100px;
+      text-align: center;
+      border-radius: 5px;
+    }
+    .second-div{
+      background-color: darkmagenta;
+      height: 150px;
+      width : 150px;
+      color: white;
+      margin:auto;
+      text-align: center;
+      border-radius: 15px;   
+    }
+  </style>
+</head>
+<body>
+  <div class="first-div">Inner div</div>
+  <div class="second-div">Outer div</div>
+  <script>
+    $('.first-div').appendTo('.second-div');
+  </script>
+</body>
+</html>

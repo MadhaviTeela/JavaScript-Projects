@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Forms</title>
+  <style>
+    body{
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    .form-div{
+      background-color:rgb(230,230,230);
+      width : 550px;
+      height : 1000px;
+      margin : auto;
+
+    }
+    form{
+      margin-left: 20px;
+      margin-right: 20px;
+    }
+    h1{
+      text-align: center;
+      text-decoration:underline;
+    }
+    fieldset{
+      border-radius: 10px;
+    }
+    .legend-text{
+      color: red;
+    }
+  </style>
+  
+</head>
+<body>
+  <!--Forms
+  used to collect information from the user by creating user Interface(Distributive Application)
+  <form>-create a form-collect data-send to the server-process
+   <label>
+    <input>-text,number,password,checkbox,radio-button
+    <textarea>
+      <select>
+        name attribute-the data send to server by this
+        action-for which server the data is going to send
+        target-after processing the data ,some response is shown-that response opened in same page/new page
+        method-whether send data through URL/body of the page(get/post)
+        get-url-security less(2048 chars only)-book marks appear
+        post-body-secure(unlimited)-book marks won't appear
+        -->
+   <div class="form-div">
+    <h1>Form Elements</h1>
+    <form action="" target="_blank" method="get">
+      <fieldset>
+        <legend class="legend-text">Fill the form</legend>
+      <label>Name :</label>
+       <input type="text" name="k" placeholder="Enter your name" value="Computer" readonly><br>
+       <label>Name :</label>
+       <input type="text" name="k" placeholder="Enter your name" value="Computer" disabled><br>
+       <!--readonly/disabled can be used
+      readonly-send to server
+      disabled-won't send to the server-->
+      <label>Name :</label>
+       <input type="text" name="k" placeholder="Enter your name" value="Computer" title="Enter alphabets only"><br>
+       <label>Password :</label>
+       <input type="text" name = "l" placeholder="Enter password" maxlength="5" title="Enter alphabets only"><br>
+       <label for = 'pass'>Password :</label>
+       <input type="password" name = "l" placeholder="Enter password" maxlength="5" id="pass" required><br>
+       <input type="submit" name="m"><br>
+       <input type="checkbox" name="c1"  checked>DBMS<br>
+       <input type="checkbox" name="c2">Java<br>
+       <input type="checkbox" name="c3">Flat<br>
+       <input type="checkbox" name="c4">WT<br>
+       <!--checkbox-to select multiple values-->
+       <input type="radio" name="r1" value="CSE">CSE<br>
+       <input type="radio" name="r1" value="ECE">ECE<br>
+       <input type="radio" name="r1">MEC<br>
+       <!--Radio-button -to select single value-->
+      </fieldset>
+       <fieldset>
+        <!--Group the related things-->
+      <legend>Branch</legend>
+      <input type="hidden" value="CSE">
+      <input type="file" name="f" accept="image/*" multiple>
+      <input type="file" name="f" accept="video/*" multiple>
+
+      <!--get some data in the form of document-->
+       </fieldset>
+      Email : <input type="email"><br>
+      Date : <input type="date"><br>
+      Color : <input type="color" name="colour"><br>
+      Range : <input type="range" name="rn"><br>
+      <!--takes only email-->
+      <input type="submit" name="s"><br>
+      <input type="reset" name="rs"><br>
+      <!--to set all the values to the initial state-->
+      <!--Advice:Not to use the hidden input type-->
+      <select multiple>
+        <!--To create drop-down list-->
+        <optgroup>
+        <option value="CSE">CSE</option>
+        <option value="ECE">ECE</option>
+        <option value="MEC">MEC</option>
+        <option value="Chemical">Chemical</option>
+        <option value="Civil">Civil</option>
+      </select><br>
+      <select>
+        <!--To create drop-down list-->
+        <optgroup label="Branch">
+        <option value="CSE">CSE</option>
+        <option value="ECE">ECE</option>
+        <option value="MEC">MEC</option>
+        <option value="Chemical">Chemical</option>
+        <option value="Civil">Civil</option>
+      </optgroup>
+      <optgroup label="Cars">
+        <option value="Tata">Tata</option>
+        <option value="Toyota">Toyota</option>
+        <option value="Hyundai">Hyundai</option>
+      </optgroup>
+        <!--To handle the backend,we use value-->
+        <!--optgroup-to group related items-->
+    </select><br>
+    Address : <br><textarea rows="5" cols="15" placeholder="Enter Address"></textarea>
+    </form>
+   </div>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <button>9a</button>
+  <button class="second-button">9b</button>
+  <button onclick="display('heads')">heads</button>
+  <button onclick="display('tails')">tails</button>
+  <p class="para-underneath"></p><br>
+  <input class="text" name="nam" placeholder="Name"
+  onkeydown="display3(event.key);">
+  <button onclick="display2();">Submit</button>
+  <p class="para2"></p>
+  <input type="text" name="num" class="input-text" onkeydown="keyhandler(event.key);">
+  <button onclick="display4()">Calculate</button>
+  <p class="para3"></p>
+  <input type="text" name="second-input" class="input2" placeholder="Enter" onkeyup="display5();">
+  <p class="para4"></p>
+  <script>
+    document.querySelector('.second-button').innerHTML="9b done!";
+    function display(c){
+      document.querySelector('.para-underneath').innerHTML = `You chose : ${c}`;
+    }
+     function display2(){
+         let tex = document.querySelector('.text');
+       document.querySelector('.para2').innerHTML = `Your name is : ${tex.value}`;
+    }
+    function display3(ek){
+          if(ek==='Enter')
+          {
+            console.log(ek);
+            display2();
+          }
+    }
+    function display4(){
+      let inp = document.querySelector('.input-text');
+      let val = Number(inp.value)*100;
+      if(val<4000){
+        val += 1000;
+        
+      }
+      document.querySelector('.para3').innerHTML = `$${val/100}`;
+    }
+    function keyhandler(ek){
+      if(ek === 'Enter'){
+        console.log(ek);
+        display4();
+      }
+    }
+    function display5(){
+      // document.querySelector('.para4').innerHTML += event.key;
+      const inputElement = document.querySelector('.input2');
+      document.querySelector('.para4').innerHTML = inputElement.value;
+    }
+  </script>
+</body>
+</html>

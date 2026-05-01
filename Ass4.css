@@ -1,0 +1,84 @@
+.gradient-bg{
+    width: 300px;
+    height: 200px;
+    background-image: linear-gradient(to bottom right,#ff0000,#0000ff);
+}
+.dotted-border{
+    /* border-width:2.5px;
+    border-color: #ff00ff;
+    border-style: dotted; */
+    border: 2px dotted #ff00ff;
+    height: 150px;
+    width: 200px;
+
+}
+.gradient-border{
+    background-image: linear-gradient(to bottom left,purple,gold,aqua);
+    border:2px solid #00ff00;
+    width:150px ;
+    height:50px;
+}
+
+.d-border{
+    border: 2px solid #ff0000;
+    padding: 5px;
+    height: 87px;
+    width: 186.5px;
+}
+.double-border{
+    border:4px solid #000000;
+    height: 100px;
+    width: 200px;
+}
+.gradient-round{
+   
+    height: 100px;
+    width: 100px;
+    background-color: #00ff00;
+    border-radius: 50%;
+    border:1px solid black; 
+}
+.one{
+    border: 2px solid magenta;
+    padding:3px;
+}
+.two{
+    border: 2px dotted mediumspringgreen;
+    padding:3px;
+}
+.three{
+    border: 2px dashed darkred;
+    padding:3px;
+}
+.four{
+    border-style: double;
+    border-color:dodgerblue;
+    border-width: 3px;
+    padding:5px;
+}
+.five{
+    border: 5px outset darkgreen;
+    padding:3px;
+}
+.six{
+    border: 5px inset teal;
+    padding:3px;
+}
+.seven{
+    border-style: groove;
+    border-color:dodgerblue;
+    border-width: 3px;
+    padding:3px;
+}
+.eight{
+    border: 4px ridge rgb(0, 255, 42);
+    padding:3px;
+}
+.nine{
+    border: 2px hidden magenta;
+    padding:3px;
+}
+.ten{
+    border: 2px none magenta;
+    padding:3px;
+}

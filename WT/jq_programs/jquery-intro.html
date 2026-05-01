@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jquery File</title>
+  <!-- <script type="text/javascript" src="jquery/jquery.js"></script> -->
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+</head>
+<body>
+  <h1 id="j">Header 1</h1>
+  <h2 class="k">Header 2</h2>
+  <h3>Header 3</h3>
+  <ul>
+    <li>CSE</li>
+    <li>ECE</li>
+    <li>MECH</li>
+    <li>CSE</li>
+    <li>ECE</li>
+    <li>MECH</li>
+    <li>CSE</li>
+    <li>ECE</li>
+    <li>MECH</li>
+  </ul>
+  <input id="text" type="text" name="n">
+  <input type="text" name="nm" id="text2">
+
+  <input id="btn" type="button" value="Button1">
+  <input id="btn" type="button" value="Button2">
+<a href="https://www.google.com">Google</a>
+<a href="https:/www.rguktn.ac.in">RGUKT</a>
+    <script>
+    /*Access-ID,class,Element,Selectors,Attributes
+    hide()
+    show()
+    toggle()-hide and show
+    text()-set/return the content of selector or element
+    html()
+    val()-return value of fields
+    css(property,value)*/
+    console.log('Through $ sign');
+    console.log($);
+    console.log('jQuery Function');
+    console.log(jQuery);
+    console.log($==jQuery);
+    var data = document.getElementsByTagName('h3')[0].innerHTML;
+    // alert(data);
+    console.log($('#j').text());
+    // $('.k').hide();
+    // $('.k').show();
+    //Function chaining
+    // $('h1').css('color','orange').css('background-color','grey').hide(5000);
+    // $('h2').css('color','orange').css('background-color','grey').slideUp(5000);
+    // $('h2').css('color','orange').css('background-color','grey').slideDown(5000);
+    $('ul li:first').css('color','red');
+     $('ul li:eq(1)').css('color','green');
+     $("ul li:last").css('color','blue');
+     $("ul li:odd").css('background-color','orange');
+     $("ul li:nth-child(3n)").css('background-color','yellow');
+     $("ul li:nth-child(5n)").css('text-decoration','underline');
+    $('input[type=text]').css('background-color','rgb(0,0,0,0.5)');
+    $('input[type=text]').css('border','none');
+    $('[href]').css('color','deeppink');
+    // $('#text').hide();
+  $('a[href]').css('color','red');
+  $('a[href = "https://www.google.com"]').css('background-color','orange');
+  console.log('line Number 43');
+  // $('h1').css('color','red');
+  $(document).ready(function(){
+  // console.log('Ready function code');
+     $('h1').css('color','red');
+     $('h2').css('color','orange').css('background-color','grey').slideUp(5000);
+  });
+  console.log('last line');
+  //ready() -execute as soon as the complete doc is ready
+  </script>
+</body>
+</html>

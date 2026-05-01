@@ -1,0 +1,70 @@
+body{
+  font-family: Arial, Helvetica, sans-serif;
+}
+.heading{
+  text-align: center;
+  font-weight: bold;
+  color:rgb(216, 21, 21);
+  border-top:3px solid blueviolet;
+  border-bottom:3px solid blueviolet ;
+  padding: 8px 16px;
+}
+form{
+  margin-left:100px;
+
+}
+.row input{
+  width: 50%;
+  border:  1px solid #ccc;
+  border-radius: 4px;
+  margin-top: 6px;
+  margin-bottom: 16px;
+  padding: 12px;
+  font-size: 20px;
+}
+ .row label{
+  width : 100%;
+  font-size: 25px;
+  display: block;
+} 
+input[type = reset],input[type=submit]{
+background-color: crimson;
+color: white;
+font-size: 25px;
+width: 50%;
+padding:10px;
+border-radius: 5px;
+border: none;
+cursor: pointer;
+}
+input[type = submit]{
+background-color: #04AA6D;
+}
+input[type=submit]:hover{
+background-color: rgb(21, 75, 21);
+}
+input[type=reset]:hover{
+background-color: rgb(196, 57, 196);
+}
+input[type=number]:disabled{
+background-color: pink;
+}
+input[type=text]:focus,input[type=password]:focus,input[type=email]:focus,input[type=tel]:focus{
+background-color: papayawhip;
+}
+.pwd-para{
+font-size: 20px;
+font-style: italic;
+color: darkcyan;
+} 
+.pwd-para span{
+color: darkred;
+font-size: 27px;
+font-weight: bold;
+}
+.msg {
+color: red;
+}
+.emoji{
+color: black;
+}

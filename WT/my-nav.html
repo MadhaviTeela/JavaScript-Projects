@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <title>My Navigation Bar</title>
+  <style>
+    h1{
+      text-align: center;
+      padding-bottom: 5px;
+      border-bottom:2px solid #732292 ;
+      margin-bottom: 50px;
+    }
+    *{
+      margin:0;
+      padding:0;
+
+    }
+    body{
+      font-family: Verdana, Geneva, Tahoma, sans-serif;
+      background-color:#98AFC7 ;
+      padding: 50px;
+    }
+    /*Navigation Rules*/
+    /* ul#main-menu,.sub-menu1,.sub-menu2{
+      list-style-type: none;
+      font-size: 10px;
+    }
+    ul#main-menu > li{
+      width: 125px;
+      text-align: center; 
+      position: relative; 
+      
+       display: flex; 
+       flex-direction: row;
+      /* border: 1px solid orangered; */
+   ul#main-menu{
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    margin-left: 20px;
+   }
+   ul#main-menu li{
+      padding: 5px;
+      border-radius: 5px;
+   }
+   ul#main-menu li a{
+    text-decoration: none;
+    color: black;
+   }
+   ul#main-menu li:hover{
+    background-color: blanchedalmond;
+   }
+   .fa-bars{
+    display: none;
+   }
+   .bar{
+    text-decoration: none;
+    color: black;
+   }
+@media screen and (max-width:800px){
+    ul#main-menu{
+      display: none;
+      flex-direction: column;
+      margin-left: 0;
+      align-items: flex-start;
+      
+    }
+    .fa-bars{
+      display: block;
+    }
+};
+  
+
+  </style>
+</head>
+<body>
+  <h1>Navigation Bar</h1>
+  <a href="#" onclick = "fun();" class="bar"> <i class="fa fa-bars"></i></a>
+ 
+  <ul id="main-menu" class="menu">
+    <li><a href="#">link 1</a></li>
+    <li><a href="#">link 2</a>
+      
+    </li>
+    <li><a href="#">link 3</a></li>
+    <li><a href="#">link 4</a> </li>
+      
+   
+    <li><a href="#">link 5</a></li>
+    
+
+  </ul>
+  
+  <script>
+    function fun(){
+      let x = document.querySelector('.menu');
+      if(x.style.display === "flex"){
+        x.style.display = "none";
+      }
+      else{
+        x.style.display = "flex";
+      }
+    }
+    
+  </script>
+</body>
+</html>

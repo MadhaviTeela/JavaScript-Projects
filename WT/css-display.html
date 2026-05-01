@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    .dis1{
+      border: 1px solid darkred;
+      display: block;
+    }
+    img{
+      border: 3px solid darkcyan;
+    }
+    .display-none{
+      display: none;
+    }
+    .div1:hover .display-none{
+       display:inline;
+    }
+  </style>
+</head>
+<body>
+  <!--display-controlling the layout of elements
+    display-block-can set height and width
+            inline-can't set height and width
+            inline-block-inline & can set height and width
+            none
+  position-arrange the elements
+      1)static(default)
+      2)fixed
+      3)sticky
+      4)relative
+      5)absolute-->
+  <p class="dis">Branches</p>
+  <b class="dis1">CSE</b>
+  <b class="dis1">ECE</b>
+  <b class="dis1">MECH</b>
+  <b class="dis1">CSE</b>
+  <b class="dis1">CSE</b>
+  <img class="img1" src="imagesfolder/cselogo.jpg" alt="" width="100px" height="100px" >
+  <img class="img1" src="imagesfolder/cselogo.jpg" alt="" width="100px" height="100px">
+  <div class="div1">
+    RGUKT Nuzvid
+    <img class="display-none" src="imagesfolder/cselogo.jpg" alt="" width="100px" height="100px" >
+  </div>
+</body>
+</html>

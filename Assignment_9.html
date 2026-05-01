@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <title>Document</title>
+</head>
+<body>
+    <h1>String Methods</h1>
+    <script>
+        var string = "Hello";
+        var str2="world";
+        document.write(string);
+        document.write(string.length);
+        document.write(string.concat(str2));
+        document.write(string.substring(1,4));
+        document.write(string.includes("to"));
+        document.write(string.indexOf("l"));
+        var res=string.replace("Hello","hi");
+        document.write(res);
+        document.write(string.slice(2,4));
+        var str="hello,world,how ,are, you";
+        document.write(str.split(","));
+        document.write(string.toLowerCase());
+        document.write(string.toUpperCase());
+        document.write(string.substr(0,3));
+        document.write(string.replaceAll("l","x"));
+        var string2="   rgukt nuzvid   ";
+        document.write(string2.trim());
+        document.write(string2.trimStart());
+        document.write(string2.trimEnd());
+        document.write(string2);
+        var res2=string.padStart(10);
+        document.write(res2);
+        var res3=string.padEnd(10,"123");
+        
+        document.write(res3);
+        
+        document.write(string.charAt(1));
+        
+        document.write(string.charCodeAt(0));
+
+
+    </script>
+    <h1>Array Methods</h1>
+    <script>
+        let array = [1, 2, 3];
+    array.push(4, 5);
+    document.write(array);
+    var d= array.pop();
+    document.write(d);
+    document.write(array.length);
+
+let String = array.toString();
+
+
+document.write(String);
+    let arr=["john","joy","hoe"];
+let fe = arr.shift(); 
+document.write(fe);
+arr.unshift("john");
+document.write(arr);
+let array1 = [1,2,3];
+let array2 = [4,5];
+let array3 = ['a','b','c'];
+let newarray = array1.concat(array2);
+document.write(newarray);
+let a = [1, 2, 3, 4, 5];
+let n = a.slice(1,4);
+document.write(n);
+
+let join = array.join('-'); 
+document.write(join);
+let ar = ['a','b','c','d','e'];
+delete ar[2];
+document.write(ar); 
+let na=[1,2,[3,4,[5,6]],[7,8],9,10];
+let fl=na.flat();
+document.write(fl);
+
+
+
+
+
+    </script>
+</body>
+</html>

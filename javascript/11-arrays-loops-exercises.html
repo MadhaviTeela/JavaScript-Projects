@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script>
+    let arr = ['hello','world','search','good'];
+    let index = -1;
+    for(let i = 0; i< arr.length ; i++){
+      if(arr[i] === 'search'){
+        index = i;
+      }
+    }
+    console.log(index);
+    arr = ['not','found'];
+    index = -1;
+    for(let i = 0 ; i < arr.length ; i++){
+      if(arr[i] === 'search'){
+        index = i;
+      }
+    }
+    console.log(index);
+    arr = ['hello','world','search','good','search'];
+    index = -1;
+    for(let i = 0 ; i < arr.length ; i++){
+      if(arr[i] === 'search'){
+        index = i;
+        break;
+      }
+    }
+    console.log(index);
+    function findIndex(array,word){
+      let index = -1;
+      for(let i = 0 ; i < array.length ; i++){
+        if(array[i] === word){
+          index = i;
+          break;
+        }
+      }
+      return index;
+    }
+    function unique(array){
+      let result = [];
+      for(let i = 0 ; i < array.length ; i++){
+        if(findIndex(result,array[i]) === -1){
+            result.push(array[i]);
+        }
+      }
+      return result;
+    }
+    console.log(findIndex(['green','red','blue','red'],'red'));
+    console.log(findIndex(['green','red','blue','red'],'yellow'));
+    console.log(unique(['green','red','blue','red']));
+    console.log(unique(['red','green','green','red']));
+    function removeEgg(foods){
+      let result = [];
+      for(let i = 0 ; i < foods.length ; i++){
+        if(foods[i] === 'egg'){
+          continue;
+        }
+        result.push(foods[i]);
+      }
+      return result;
+    }
+    console.log(removeEgg(['egg','apple','egg','egg','ham']));
+    function removeEggs(foods){
+      let result = [];
+      let c = 0;
+      for(let i = 0; i < foods.length ; i++){
+          if(foods[i] === 'egg' && c < 2){
+              c++;
+              continue;
+            
+          }
+          result.push(foods[i]);
+      }
+      return result.reverse();
+    }
+    let foodsArray = ['egg','apple','egg','egg','ham'];
+    let array2 = foodsArray.slice()
+    console.log(removeEggs(array2.reverse()));
+    console.log(foodsArray);
+    for(let i = 1 ; i <= 20 ; i++){
+      if(i%3 === 0 && i%5 === 0){
+        console.log('FizzBuzz');
+      }
+      else if(i%3 === 0){
+        console.log('Fizz');
+      }
+      else if(i%5 === 0){
+        console.log('Buzz');
+      }
+      else{
+        console.log(i);
+      }
+    }
+    
+  </script>
+  
+
+</body>
+</html>

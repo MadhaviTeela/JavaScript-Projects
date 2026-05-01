@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <title>Todo List</title>
+  <style>
+    *{
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    .heading{
+      color: darkred;
+      font-size: 40px;
+      font-weight: bold;
+      margin-top: 0;
+    }
+    .save-button{
+      color: white;
+      background-color: rgb(5, 131, 5);
+      border: none;
+      border-radius: 5px;
+      padding:10px 30px;
+      font-size: 14px;
+    }
+    .removed{
+      color: white;
+      background-color: rgb(238, 20, 20);
+      padding:10px 10px;;
+      border: none;
+      border-radius: 5px;
+    }
+    .input-text{
+      display: grid;
+      grid-template-columns: 300px 200px;
+    }
+    .todo-text{
+      height: 25px;
+      width: 200px;
+    }
+    .t{
+      display: grid;
+      grid-template-columns: 50px 250px 100px ;  
+      margin-top: 20px;
+    }
+    .t input[type="checkbox"] {
+      margin-right: 10px; 
+    }
+    .t span{
+      font-size: 20px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Todo List</h1>
+  <p class="heading">My Todos</p>
+  <div class="todo">
+    <div class="input-text">
+      <div>
+       <input type="text" class="todo-text"></div>
+       <div>
+       <button class="save-button">save</button></div>
+    </div>
+    <div class="things">
+      
+    </div>
+  </div>
+  <script>
+    $(document).ready(function(){
+      $('.save-button').click(function(){
+        var thing = $('.todo-text').val();
+        $('.things').append(`<div class='t'><input type=checkbox><span>${thing}</span><button class='removed'>remove</button></div>`);
+      });
+      $('.things').on('click', '.removed', function(){
+        $(this).closest('.t').remove(); 
+      });
+    
+    });
+  </script>
+</body>
+</html>

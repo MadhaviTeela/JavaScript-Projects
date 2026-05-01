@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    .container{
+      width:50%;
+      float:left;
+      height:400px;
+      background-image: linear-gradient(yellow,pink,blue);
+    }
+    .f{
+      font-size: 3rem;
+      font-weight: bold;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    .rcontainer{
+      width:45%;
+      float:right;
+      height:400px;
+      background-image: linear-gradient(yellow,pink,blue);
+      /* margin-left:1px; */
+    }
+    .portrait{
+      display: none;
+    }
+     @media only screen and (max-width:800px){ 
+      /* less than 800px */
+       .container,.rcontainer{
+        width: 100%;
+      } 
+      .f{
+        font-size: 1.5rem;
+        font-style: italic;
+        font-family: 'Times New Roman', Times, serif;
+        text-decoration: underline;
+      }
+      .landscape{
+        display: none;
+      }
+      .portrait{
+        display: inline;
+      }
+    }
+    @media not screen and (min-width:800px){
+      /* more than 600px */
+      body{
+        background-color: lightcyan;
+      }
+    }
+    /* @media only screen and (min-width:400px and max-width:800px){
+
+    }
+    @media only screen and (min-width: 400px or max-width:800px){
+
+    } */
+    /* @media only screen and (orientation : portrait){
+
+    } */
+    /* @media not screen and (orientation : landscape){
+      
+    } */
+  </style>
+</head>
+<body>
+  <div class="container">
+    <p class="f">Hi! Hello welcome to Department of CSE,RGUKT Nuzvid</p>
+    <p class="landscape">This is landscape mode</p>
+  </div>
+  <div class="rcontainer">
+    <p class="f">Hi! Hello welcome to Department of CSE,RGUKT Nuzvid</p>
+    <p class="portrait">This is portrait mode</p>
+   
+  </div>
+  <!-- <div class="lcontainer"> -->
+    <!-- <p class="f">Hi! Hello welcome to Department of CSE,RGUKT Nuzvid</p> -->
+
+
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <style>
+    table,th,td{
+      border : 1px solid greenyellow;
+      border-collapse: collapse;
+      width:400px;
+      padding: 3px 5px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Zebra Table Model</h1>
+  <table>
+    <tr>
+      <th>Student Name</th>
+      <th>Marks in Science</th>
+    </tr>
+    <tr>
+      <td>Janet</td>
+      <td>85.00</td>
+    </tr>
+    <tr>
+      <td>David</td>
+      <td>92.00</td>
+    </tr>
+    <tr>
+      <td>Arthur</td>
+      <td>79.00</td>
+    </tr>
+    <tr>
+      <td>Bill</td>
+      <td>82.00</td>
+    </tr>
+  </table>
+  <script>
+    $(document).ready(function(){
+      $('tr:nth-child(even)').css('backgroundColor','greenyellow');
+    })
+  </script>
+</body>
+</html>

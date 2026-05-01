@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DOM-Traversing</title>
+  <script src="jquery/jquery.js"></script>
+</head>
+<body>
+  <h1>JQuery DOM Traversing</h1>
+  <button id="b1">Submit</button>
+  <p id="op" class="pr">Outer Paragraph</p>
+  <ul>
+    <li class="k">CSE</li>
+    <li id="sli" class="j">
+      <p id="inp" class="ip">Inner Paragraph</p>
+      <div>
+        <a href="#">link</a>
+        content
+        <p id="para" class="innerp pr">Inside div tag</p>
+      </div>
+    </li>
+    <li class="k">ECE</li>
+    <li class="k">MECH</li>
+
+  </ul>
+  <script>
+    $(document).ready(function(){
+      $('#b1').click(function(){
+        // var k = $('div').parent().text();
+        // var k = $('#p').parent().text();
+        // var k = $('ul').parent().text();
+      //  $('ul').parent().css('color','red');
+        // alert(k);
+        // $('#para').parent().css('color','red');
+        // $('#para').parents("ul").css('color','red');
+
+        // $('#para').parentsUntil("ul").css('color','red');
+        // $('ul').children().css('color','red');
+        // $('#sli').children().css('color','red');
+        // $('body').find('p').css('color','red');
+        // $('ul').children('.k').css('color','red');
+        // $('ul').children().each(function(){
+        //    var k = $(this).text();
+        //    alert(k);
+        // });
+        // $('li').siblings().each(function(){
+        //   var k = $(this).text();
+        //   alert(k);
+        // })
+        // $('#inp').siblings().each(function(){
+        //   var k = $(this).text();
+        //   alert(k);
+        // })
+        // $('#para').siblings().each(function(){
+        //   var k = $(this).text();
+        //   alert(k);
+        // });
+        // $('body').siblings().each(function(){
+        //   var k = $(this).text();
+        //   alert(k);
+        // })
+        // alert($('h1').next().text());
+        // alert($('button').next().text());
+        // alert($('#op').next().text());
+        // alert($('h1').nextAll().text());
+
+        // alert($('#op').prev().text());
+        // alert($('#op').prevAll().text());
+        //  alert($('p').first().text()); 
+        // alert($('p').last().text());
+        //alert($('p').eq(0).text()); //Outer Paragraph
+        //alert($('p').eq(1).text()); //Inner Paragraph
+        //alert($('p').eq(2).text()); //Inside div tag
+      //  alert($('p').filter('.pr').text());
+      alert($('p').not('.pr').text());
+     
+
+         
+      })
+    })
+  </script>
+</body>
+</html>

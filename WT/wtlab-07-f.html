@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <style>
+    #s{
+      padding: 5px 17px;
+      margin-left: 20px;
+    }
+    h1{
+      color: darkcyan;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+  </style>
+</head>
+<body>
+  <h1>Select your Favourite Game</h1>
+  <select name="sel" id="s">
+    <option value="Cricket">Cricket</option>
+    <option value="Cricket">Volley Ball</option>
+    <option value="Cricket">Foot Ball</option>
+    <option value="Cricket">Shuttle</option>
+    <option value="Cricket">Badminton</option>
+  </select>
+ <script>
+  $(document).ready(function(){
+    $('#s').empty();
+    $('#s').append('<option selected="selected" value="Cricket">Cricket</option>');
+  })
+ </script> 
+</body>
+</html>

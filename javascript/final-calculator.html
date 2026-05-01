@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>calculator</title>
+  <style>
+    body{
+      background-color:black ;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    button{
+      width : 50px;
+      height : 50px;
+      border-color: rgb(100,100,100);
+      font-size: 26px;
+      margin : 5px;
+      border: none;
+      border-radius: 25px;
+      background-color: rgb(51,51,51);
+      color: white;
+      margin-right: 5px;
+      
+    } 
+    .orange-button{
+      background-color: rgb(254,160,10);
+    }
+    .para{
+      color: white;
+      font-size: 45px;
+      margin-top: 15px;
+      margin-bottom: 5px;
+    }
+    .clear-button{
+      font-size: 17px;
+    }
+  </style>
+</head>
+<body>
+  <p class="para"></p>
+  <p>
+  <button onclick="updateCalculation('1')">1</button>
+  <button onclick="updateCalculation('2')">2</button>
+  <button onclick="updateCalculation('3')">3</button>
+  <button onclick="updateCalculation(' + ')" class="orange-button">+</button>
+ 
+  </p>
+
+  <p>
+    <button onclick="updateCalculation('4');">4</button>
+    <button onclick="updateCalculation('5');">5</button>
+    <button onclick="updateCalculation('6');">6</button>
+  <button onclick="updateCalculation(' - ');" class="orange-button" >-</button>
+    
+    <!-- <button onclick="calculation += ' + ';console.log(calculation);">+</button>
+    <button onclick="eval(calculation);calculation = eval(calculation);console.log(calculation);">=</button> -->
+    </p>
+
+    <p>
+      <button onclick="updateCalculation('7');">7</button>
+      <button onclick="updateCalculation('8')">8</button>
+      <button onclick="updateCalculation('9');">9</button>
+      <button onclick="updateCalculation(' * ');" class="orange-button">x</button>
+     
+      <!-- <button onclick="eval(calculation);calculation = eval(calculation);console.log(calculation);">=</button> -->
+      </p>
+      <p>
+        <button onclick="updateCalculation('0');">0</button>
+        <button onclick="updateCalculation('.');">.</button>
+        <button onclick="updateCalculation('=');">=</button>
+        <button onclick="updateCalculation(' / ');" class="orange-button">/</button>
+      </p>
+      <p>
+        <button onclick="updateCalculation('AC');" class="clear-button">Clear</button>
+
+      </p>
+  <script>
+    let calculation = localStorage.getItem('calculation');
+    if(!calculation){
+      calculation = '';
+    }
+    function updateCalculation(value){
+      if(value === '='){
+        calculation = eval(calculation);
+      }
+      else if(value === 'AC'){
+        calculation = '';
+      }
+      else{
+      calculation += value;
+      }
+      localStorage.setItem('calculation',calculation);
+      console.log(calculation);
+      displayCalc();
+    }
+    function displayCalc(){
+      document.querySelector('.para').innerHTML = calculation;
+    }
+  </script>
+</body>
+</html>

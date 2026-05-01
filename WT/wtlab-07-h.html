@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <style>
+    body{
+      font-family:Arial, Helvetica, sans-serif;
+    }
+    table,th,td{
+      border: 1px solid rgb(94, 87, 87);
+      border-collapse: collapse;
+    }
+    th,td{
+      padding:5px;
+    }
+    thead{
+      background-color: rgb(235, 79, 79);
+    }
+    tbody tr:nth-child(even){
+      background-color: rgba(222, 184, 135, 0.712);
+    }
+    .btn{
+      background-color: darkblue;
+      color: white;
+      padding:10px 20px;
+      border: none;
+      border-radius: 5px;
+      margin: 10px auto 10px;
+    }
+  </style>
+</head>
+<body>
+  <table width="500">
+    <thead>
+    <tr>
+      <th>Emp Id</th>
+      <th>First Name</th>
+      <th>Last Name</th>
+      <th>Department</th>
+
+    </tr></thead>
+    <tbody>
+    <tr>
+      <td>101</td>
+      <td>Donald</td>
+      <td>Patrick</td>
+      <td>Finance</td>
+    </tr>
+    <tr id="r2">
+      <td>102</td>
+      <td>Samuel</td>
+      <td>Samson</td>
+      <td>Marketing</td>
+    </tr>
+    <tr>
+      <td>103</td>
+      <td>Ian</td>
+      <td>Jacobo</td>
+      <td>Finance</td>
+    </tr>
+    <tr>
+      <td>104</td>
+      <td>David</td>
+      <td>Johnson</td>
+      <td>Marketing</td>
+    </tr>
+    <tr>
+      <td>105</td>
+      <td>Ian</td>
+      <td>Smith</td>
+      <td>Marketing</td>
+    </tr></tbody>
+  </table>
+  <button class="btn">Remove row</button>
+  <script>
+    $(document).ready(function(){
+      $('.btn').click(()=>{
+        $('#r2').remove();
+      })
+    })
+  </script>
+</body>
+</html>

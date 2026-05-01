@@ -1,0 +1,30 @@
+body{
+  font-family: Tahoma, sans-serif;
+  height: 100%;
+}
+.container{
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+  justify-content: flex-start;
+}
+.sub-con{
+  height : 100px;
+  width : 100px;
+  border-top: 1px solid #687291;
+  margin-bottom: 4px;
+  font-size: 40px;
+  text-align:center;
+}
+.sub-con:nth-child(even){
+  background-color: #dfe1e7;
+}
+.sub-con:nth-child(odd){
+  background-color: #eeeff2;
+}
+.sub-con:last-child{
+  background-color: #687291;
+  border: 4px solid black;
+  text-align: center;
+  line-height: 100px;
+}

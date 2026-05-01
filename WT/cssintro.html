@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    h1{
+      color:red;
+      font-size: 25px;
+      text-align:center;
+
+    }
+    body{
+      background-color: antiquewhite;
+
+   }
+   h2{
+    color: green;
+   }
+   /* Descendant selector */
+   /* div p{
+    color: red;
+   } */
+   /* child selector */
+     /* div > p{
+    color: red;
+   }  */
+   /*Adjacent child selector*/
+    /* div + p{
+    color: red;
+   }   */
+   /* General sibling  selector */
+   div ~ p{
+    color: red;
+   }
+   .container{
+    background-color: aquamarine;
+    border: 1px solid black;
+   }
+   .branch {
+    font-size: 35px;
+   }
+
+  </style>
+ 
+</head>
+<body>
+  <!--CSS describes how html elements look on webpage
+  Cascading-inheritance
+  Style-format(rules)
+  Sheets-pages-->
+  <!--One or more selectors are separated with combinators(space,+,~,>)
+  Inline styles:definite/specific styles to html elements
+  External style:link other css file to html file
+  Internal styles:using style tag in head section--->
+  <h1>Welcome to Index page</h1>
+  <h1>Introduction to CSS.....Welcome to learn styling language</h1>
+  <h2>HTML</h2>
+  <h2>CSS</h2>
+  <h2>Javascript</h3>
+   <!--Advantages:reuse of code
+          Easy maintainance
+          platform Independent
+          offline Browsing-->
+   <!--priority-inline,internal,external(global)-->
+   <!--priority-element,id,class-->
+<!--combinators-mediators between various kind of selectors-->
+<!--Descendant selector:all the elements which are downside
+  div p{color:red;}
+child selector
+ div > p{color:red;}
+adjacent sibling selector
+ div + p{color:red;}
+general sibling selector
+ div ~ p{color:red;}-->
+ <div class="container branch" id="in">
+  <p>CSE</p>
+  <p>ECE</p>
+  <p>
+   MEC
+  </p>
+  <b>Chemical</b>
+  <span>
+    <p>MME</p>
+  </span>
+  <p>Aeronatical</p>
+ </div>
+ <p>RGUKT Nuzvid</p>
+ <b>Rgukt Nuzvid</b>
+ <p>rgukt nuz</p>
+ <div>
+  <p>Vijayawada</p>
+ </div>
+ <p>Vizianagaram</p>
+ <b>Srikakulam</b>
+ <p>Visakhapatnam</p>
+</body>
+</html>

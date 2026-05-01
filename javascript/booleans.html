@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Booleans</title>
+</head>
+<body>
+  <script>
+    // console.log(3<5);
+    // if(true){
+    //   console.log('hello');
+    // }
+    // else{
+    //   console.log('else');
+    // }
+
+    // const age = 15;
+
+    // if(age >= 16){
+    //      console.log('You can drive');
+    // }
+    // else if(age >= 14){
+    //   console.log('Almost there');
+    // }
+    // else{
+    //   console.log('You cannot drive');
+    // }
+    // let cart = 5;
+    // if(cart){
+    //   console.log('hi');
+    // }
+    // let vat;
+    // console.log(vat);
+    // vat = 6;
+    // console.log(vat);
+    // const msg = 0 && 1;
+    // console.log(msg);
+    // let r = 5>7 ? 'yes' : 'no';
+    // console.log(r);
+    // const d = undefined || 0;
+    // console.log(d);
+    let hour = 24;
+    const name = 'mad';
+    if(hour >= 6 && hour < 12){
+      console.log(`Good morning ${name}`);
+    }
+    else if(hour >= 12 && hour < 17){
+      console.log(`Good afternoon ${name}`);
+    }
+    else{
+      console.log(`Good night! ${name}`);
+    }
+
+    let age = 75;
+    let isHoliday = true;
+    if((age <=6 || age >=65) && !isHoliday){
+      console.log('Discount');
+    }
+    else{
+      console.log('No Discount');
+    }
+
+    const rnum = Math.random();
+    console.log(rnum);
+    let result = '';
+    if(rnum < 1/2){
+      result = 'heads';
+    }
+    else{
+      result = 'tails';
+    }
+
+    let guess = 'tails';
+    if(guess === result)
+        console.log('You win');
+    else{
+      console.log('You lose');
+    }
+
+    
+    result = rnum < 1/2 ? 'heads' : 'tails';
+    console.log(result);
+    let res = guess === result ? 'You win' : 'You lose';
+    console.log(res);
+  </script>
+</body>
+</html>

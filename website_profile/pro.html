@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="hero-header">
+      <div class="wrapper">
+        <header>
+          <div class="logo">
+            <i class="fa-solid fa-t"></i>
+            <div class="logo-text">Madhavi Teela</div>
+          </div>
+          <nav>
+            <div class="togglebtn">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <ul class="navlinks">
+              <li><a href="#">Home</a></li>
+              <li><a href="#">Portfolio</a></li>
+              <li><a href="#">Resume</a></li>
+              <li><a href="#">Blog</a></li>
+              <li><a href="#">Contact</a></li>
+              
+            </ul>
+          </nav>
+        </header>
+        <div class="container">
+          <div class="hero-pic">
+            <img src="my_images/mine.jpg" alt="profle pic">
+          </div>
+          <div class="hero-text">
+            <h5>Hi I'm <span class="pro input">Web Developer</span></h5>
+            <h1>Madhavi Teela</h1>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. 
+            </p>
+            <div class="btn-group">
+              <a href="#" class="btn active">Download CV</a>
+              <a href="#" class="btn">Hire Me</a>
+            </div>
+            <div class="social">
+              <a href="#"><i class="fa-brands fa-facebook"></i></a>
+              <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+              <a href="#"><i class="fa-brands fa-instagram"></i></a>
+              <a href="#"><i class="fa-brands fa-dribble"></i></a>
+              <a href="#"><i class="fa-brands fa-pinterest"></i></a>
+            </div>
+          </div>
+        </div>
+ 
+        <div class="about">
+          <h1>About Me</h1>
+          <p>I'm Creative Director and UI/UX Designer from Sydney,Australia,working in web development and print mrdia.I enjoy turning complex problems into simple,beautiful and intuitive designs.</p>
+          <p>
+            My aim is to brng across your message and identity in the most creative way.I created web design for many famous brand companies.
+          </p>
+          <h2>What I Do !!!</h2>
+          <div class="work">
+            <div class="workbox">
+              <div class="icon">
+                <img src="images/ui.svg" alt="Logo">
+              </div>
+              <div class="desc">
+                <h3>UI/UX Designer</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt</p>
+              </div>
+            </div>
+            <div class="workbox">
+              <div class="icon">
+                <img src="images/app.svg" alt="Logo">
+              </div>
+              <div class="desc">
+                <h3>App Development</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt</p>
+              </div>
+            </div>
+            <div class="workbox">
+              <div class="icon">
+                <img src="images/api.svg" alt="Logo">
+              </div>
+              <div class="desc">
+                <h3>API Development</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt</p>
+              </div>
+            </div>
+            <div class="workbox">
+              <div class="icon">
+                <img src="images/web.svg" alt="Logo">
+              </div>
+              <div class="desc">
+                <h3>Web Development</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.10/typed.js" integrity="sha512-tQQXRDB2wEmuJGtFrmmoFYzNTq8StA1XJrfO0OQbbTxd9G0CwaTDL6/C1y805IlvBVrMwOqob1kf6r/2U5XXVg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script>
+      var togglebtn = document.querySelector(".togglebtn");
+      var nav = document.querySelector(".navlinks");
+      var links = document.querySelector("navlinks li");
+
+      togglebtn.addEventListener("click",function(){
+        this.classList.toggle("click");
+        nav.classList.toggle("open");
+      })
+      var typed = new Typed(".input",{
+        strings : ["Frontend Developer","UX Designer","Web Developer"],
+        typedSpeed : 70,
+        backSpeed : 55,
+        loop : true
+      });
+    </script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  
+  <script src="jquery/jquery.js"></script>
+  <script src="jQuery.jqplugin.js"></script>
+  <title>JQuery Plugins</title>
+  <style>
+
+  </style>
+</head>
+<body>
+  <b>CSE Website</b>
+  <a href="#">New web link</a>
+  <button id="b1">Click here!</button>
+  <script>
+    $(document).ready(function(){
+      $('#b1').click(function(){
+         $('b').display();
+         $('a').display();
+        //  $('p').display();
+      })
+    })
+  </script>
+</body>
+</html>

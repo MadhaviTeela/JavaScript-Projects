@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Advanced Functions</title>
+</head>
+<body>
+  <!--Functions are values
+  we can save functions in variables
+anonymous function-function without name
+normal function writing has advantages
+*Easier to read
+*Hoisting(don't have to worry about the order f calling and creating function)-->
+<!--Hoisting doesn't work with anonymous functions-->
+  <script>
+     function greeting(){
+        console.log('hello');
+     }
+     greeting();
+     const num = 2;
+     const function1 = function greeting(){
+      console.log('hello2');
+     }
+     const function2 = function(){
+      console.log('hello3');
+     }
+     console.log(function1);
+     console.log(typeof function1);
+     function1();
+     const object1 = {
+        num : 2,
+        fun : function greeting(){
+          console.log('hello3');
+        }
+     }
+     object1.fun();
+     function display(param){
+       console.log(param);
+     }
+     display(2);
+     function run(param){
+        param();
+     }
+     run(function(){
+      console.log('Hello 5')
+     });
+    //  setTimeout()-allows us to run a function in the future
+      //  takes 2 parameters 1)a function that we want to run in the future.
+      //  2)time -how long to wait before running this function
+    setTimeout(function(){
+      console.log('time-out');
+    },3000);
+    console.log('next line');
+    setInterval(function(){
+      console.log('Interval');
+    },3000);
+    console.log('next line 2');
+    //Asynchronous code-won't wait for a line to finish before going to the nexxt line
+    // eg:setTimeout()
+    //Synchronous code-will wait for one line to finish before going to the next line
+    //Advantages of Asynchronous
+    //-It doesn't block our code for 3 sec
+    //setInterval()-keep running the function every 3 seconds
+    [
+      'make dinner',
+      'wash dishes',
+      'watch youtube'
+    ].forEach((value,index) => {
+      if(value === 'wash dishes'){
+        return;
+      }
+        console.log(index);
+        console.log(value);
+    });
+    
+    const regularFunction = function(){
+      console.log('hello');
+      return 5;
+    }
+    const arrowFunction = () => {
+      console.log('hello');
+      return 6;
+    }
+    arrowFunction();
+
+  //  const oneParam = (param) =>{
+  //      console.log(param+1);
+  //   }
+    const oneParam = param =>{
+       console.log(param+1);
+    }
+    oneParam(2);
+
+    // const oneLine = () => {return 2+3};
+    // console.log(oneLine());
+
+    const oneLine = () =>  2+3;
+    console.log(oneLine());
+
+    const object2 = {
+      method: () => {
+
+      },
+      method(){
+        
+      }
+
+    }
+
+     </script>
+  
+</body>
+</html>

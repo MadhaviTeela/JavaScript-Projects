@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html>
+  <head> <!--logical section of the webpage-->
+    <title>WT</title>
+    <!--link 1)create logo
+             2)External resources to the webpage-->
+    <link rel="icon" type = "image/jpeg" href="images/a2.jpg">
+    <!-- <link rel="stylesheet" type="text/css" href="file.css"> -->
+    <!-- meta tags are used for search engine optimization.
+    and Ranking of the website. -->
+    <meta charset="utf8"> <!--Html website uniquely in all browsers(utf-16,ASCII...)-->
+    <meta name="viewport" content="width=device-width" initial-scale="1.0" maximum-scale="1.0" minimum-scale="1.0" user-scalable="1.0">
+    <meta name="author" content="T.Madhavi">
+    <meta name="keywords" content="Html,basic concepts of html,html introduction"><!--keywords for searching-->
+    <meta name="Description" content="This webpage will helps to know html basic tags"><!--It is the desc which we see before opening the webpage-->
+    <!-- <meta http-equiv="refresh" content="5">for every 5 seconds the page will refresh -->
+    <meta name="revised" content="1st feb 2024">
+    <!--make integration with our website and social sites->open graph(og) meta tags-->
+    <meta property="og:url" content="www.rgukt.ac.in">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Mad">
+    <meta property="og:description" content="...........">
+    <meta property="twitter:card" content="summary">
+    <style type="text/css">
+      /* Used for more look and feel */
+      .css-styles{
+        color :darkviolet;
+        font-size : 20px;
+        background-color: bisque;
+
+      }
+    </style>
+    <script></script>
+    <!-- Used to write scripts -->
+  </head>
+  <body link="green" alink="red" vlink="blue">
+    <a href="#Bottom" id="Top">Go to Bottom</a>
+    <h1>Heading1</h1>
+    <h2>Heading2</h2>
+    <h3>Heading3</h3>
+    <h4>Heading4</h4>
+    <h5>Heading5</h5>
+    <h6>Heading6</h6>
+      <hr>
+      <h1>Formatting Tags</h1>
+      <b>Computer</b>
+      <i>Laptop</i>
+      <u>Tablet</u><br>
+      <strike>Smoking</strike>
+      <p>x<sup>2</sup></p>
+      <p>H<sub>2</sub></p>
+      <big>Big</big>
+      <small>Small</small>
+      <!-- All Formatting tags are by default inline -->
+      <h1>Anchor Tag</h1>
+      <!-- Uses for create links-Navigation
+           1)within the webpage 
+           2)within the website
+           3)third party sites-->
+        <a href="#">Click here</a>
+        <a href="http://www.rguktn.ac.in" target="_blank/_self/_parent" title="Moving to RGUKT Nuzvid site">RGUKT</a><!--Third party navigation-->
+        <!-- <a href="Downloads/DLD CONTENT.pdf">DLD Content</a>other page -->
+        <a href="#Top" id="Bottom">Go to top </a>
+      <h1>Images</h1>
+      <hr>
+      <img src="imagesfolder/canva.jpeg" alt="" title="canva" border="3">
+      <a href="#"><img src="imagesfolder/canva.jpeg" alt="" title="canva" border="3"></a>
+      <!--To give multiple links on one image we go for image mapping-->
+      <h1>Image Mapping</h1>
+      <h1>Divide the image into multiple parts(Hot region)</h1>
+      <!--<area>-Hot region,shape='circle',cords="to define the size of shape"-->
+      <img src="imagesfolder/canva.jpeg" alt="" title="image mapping" usemap="#imagemap" height="400px" width="400px">
+      <map name="imagemap">
+      <area shape="circle" coords="40,40,50" href="#">
+      <area shape="circle" coords="100,100,50" href="#"></map>
+      <h1>Marquee(To scroll info)</h1>
+
+      <marquee onmouseover="this.stop()" onmouseout="this.start()" behavior="" direction="right" scrollamount="15" loop="3" bgcolor="pink"><b><i><font  color='blue' family="Arial"><a href="https://google.com" target="_blank">Web Technologies</a></font></i></b></marquee>
+      <h1>Tables</h1>
+      <p>To arrange the data in particular order(rows and cols).</p>
+
+      <table border="1" width="400" bordercollapse="collapse" text-align="center" cellspacing="5" cellpadding="10">
+        <caption>Table 5.3:Table Example</caption>
+      <tr><th>s.no</th>
+        <th>name</th>
+        <th>city</th></tr>
+        <tr><td>1</td>
+          <td>2</td>
+          <td bgcolor="yellow">3</td></tr>
+          <tr><td>4</td>
+            <td>5</td>
+            <td>6</td></tr>
+            <tr><td>7</td>
+              <td>8</td>
+              <td>9</td></tr>
+            </table>
+
+        <table border="1" width="400" rules="rows">
+          <caption>Example2</caption>
+          <thead> <tr>
+            <th colspan="4">Rgukt Details</th>
+          </tr></thead>
+         <tbody>
+          <tr><td colspan="2">Proof</td>
+              <td colspan="2" rowspan="2">College</td>
+          </tr>
+          <tr><td>sno</td>
+             <td width="50%">ID</td></tr>
+
+             <tr><td>1</td>
+              <td>1</td>
+              <td bgcolor="powderedblue">1</td>
+              <td>1</td></tr>
+              <tr><td>sno</td>
+                <td>ID</td></tr>
+                <tr><td>1</td>
+                 <td>1</td>
+                 <td>1</td>
+                 <td>1</td></tr></tbody>
+                 <tfoot><tr><td colspan="4" align="center">created by me</td></tr></tfoot>
+        </table>
+
+        <table border="1" width="400">
+          <caption>Example2</caption>
+          <thead> <tr>
+            <th colspan="4">Rgukt Details</th>
+          </tr></thead>
+         <tbody bgcolor="pink">
+          <tr><td colspan="2">Proof</td>
+              <td colspan="2" rowspan="2">College</td>
+          </tr>
+          <tr><td>sno</td>
+             <td width="50%">ID</td></tr>
+
+             <tr><td>1</td>
+              <td>1</td>
+              <td bgcolor="powderedblue">1</td>
+              <td>1</td></tr>
+              <tr><td>sno</td>
+                <td>ID</td></tr>
+                <tr><td>1</td>
+                 <td>1</td>
+                 <td>1</td>
+                 <td>1</td></tr></tbody>
+                 <tfoot bgcolor="yellow"><tr><td colspan="4" align="center">created by me</td></tr></tfoot>
+        </table>
+        <h1>Lists</h1>
+        <p>To arrange data in different formats</p>
+        <!--To arrange data in different formats
+            1)Ordered list
+            2)Unorderes list
+            3)Definition list-->
+          <ol type="1" start="3"><li>ECE</li>
+            <li>CSE</li>
+            <li>Mechanical</li>
+            <li>Chemical</li>
+
+          </ol>
+          <!--start attribute not supported by alpha and romans-->
+          <ul type="square"><li>ECE</li>
+            <li>CSE</li>
+            <li type="none">Mechanical</li>
+            <li><img src="imagesfolder/canva.jpeg" height="20"></li>
+
+          </ul>
+          <!--By default ul take disc-->
+
+          <dl>
+            <dt>CSE</dt>
+            <dd>Computer Science Engineering</dd>
+            <dt>CSE</dt>
+            <dd>Computer Science Engineering</dd>
+          </dl>
+          
+          <abbr title="Computer Science Engineering">CSE</abbr><sup>*</sup>
+
+          <pre>CSE is good branch
+It is a branch of 
+Technical Sciences
+          </pre>
+        <h1>Styles</h1>
+        <h1 style="background-color: palevioletred;">Heading</h1>
+        <p><q>Madhavi</q></p>
+        <h1>Special Characters</h1>
+        Right Arrow -><br>
+        <!--1)Number Entity Format
+            2)Named Entity Format-->
+          Right arrow &rarr;<br>
+          left arrow &larr;<br>
+          Up arrow &uarr;<br>
+          down arrow &darr;<br>
+          Up arrow &#8593<br>
+          Right arrow &#8594<br>
+          down arrow &#8595<br>
+          Double arrow &#8596<br>
+          Double arrow &#8597<br>
+          Trade mark &trade; &#8482<br>
+          <!--To provide space between words-->
+          Hello &nbsp;&nbsp;&nbsp; Students!<br>
+          Hearts &hearts; &#9829<br>
+          Cake &#x1F382;<br>
+          Smile &#128516;<br>
+          &#128525;<br>
+          &#128151;<br>
+     <h1>Color Coding System</h1>
+     <!--1)Color Names
+         2)Hexadecimal colors
+           #000000
+           #000001
+           #000002
+           first 2 0's-red  #FF0000
+           second 2 0's-green #00FF00
+           third 2 0's-blue #0000FF
+         3)rgb(0-255,0-255,0-255)
+         4)HSL(Hue,Saturation,Lightness)
+             (Rounded circle-degrees-0 degree-red,120 degrees-green
+              240 degrees-blue;Saturation-%-shading-0%-transparent,100%-full color;Lightness-%-0%-black,100%-white)
+            hsl(120,50%,50%)
+          5)rgba(0-255,0-255,0-255,0.0-1.0),a-alpha channel -Opacity
+          6)hsla(0-255,%,%,0.0-1.0)-->
+          <p style="color:blue">Hello World!</p>
+          <p style="color:#0000FF">Hello World!</p>
+          <p style="color:rgb(0,0,255)">Hello World!</p>
+          <p style="color:hsl(240,50%,50%)">Hello World!</p>
+          <p style="color:rgba(0,0,255,0.5)">Hello World!</p>
+          <p style="color:hsla(240,50%,50%,0.5)">Hello World</p>
+          
+      <h1 class="css-styles">Introduction to CSS.....Welcome to learn styling language</h1>
+      <!--Advantages:reuse of code
+          Easy maintainance
+          platform Independent-->
+          <table border="1" width="400" bordercollapse="collapse">
+            <tr>
+              <th>1</th>
+              <th>1</th>
+              <th>1</th>
+            </tr>
+            <tr>
+              <td>1</td>
+              <td>1</td>
+
+              <td>1</td>
+
+            </tr>
+          </table>
+  </body>
+</html>

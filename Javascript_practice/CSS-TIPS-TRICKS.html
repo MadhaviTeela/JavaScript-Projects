@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Tips and Tricks</title>
+  <!--1)Clip-path
+      2)Perspective
+      3)filters
+      4)Styling inputs
+      -->
+  <style>
+    .container,.container2{
+      width: 500px;
+      height : 500px;
+      background-color: rebeccapurple;
+      clip-path: circle(50% at 100px 10px);
+      transition: all 2s;
+    }
+    .container:hover{
+      clip-path: circle(100%);
+    }
+    .container2{
+      clip-path: circle(50% at 0px 0px);
+
+    }
+  </style>
+</head>
+<body>
+  <div class="container"></div>
+  <div class="container2"></div>
+
+</body>
+</html>

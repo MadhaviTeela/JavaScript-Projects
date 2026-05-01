@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DOM Objects</title>
+</head>
+<body>
+  <div>
+    <p>List of number are :</p>  <!--first child-->
+    <ul id="lists">
+      <li>1</li> <!--first child-->
+      <li>2</li>
+      <li>3</li>  <!--last child-->
+    </ul>
+    <b>End of the numbers</b>
+  </div>
+  <script>
+    var d = document.getElementById('lists');
+    console.log(d);
+    console.log(d.firstChild);
+    console.log(d.firstElementChild);
+    console.log(d.firstElementChild.innerHTML);
+    console.log(d.children);
+    console.log(d.children[0]);
+    console.log(d.childNodes);
+    console.log(d.childNodes[0]);
+    console.log(d.nextElementSibling);
+    // document.createElement('img');
+    var i = document.createElement('img');
+    i.setAttribute('src','imagesfolder/rguktlogo.jpeg');
+    var u = document.getElementById('lists');
+    u.append(i);
+    //u.prepend(i);
+    //u.appendChild(i);
+    u.append('mad');
+    //u.appendChild('Madhavi');->gives error
+    var k = document.createTextNode('Madhavi');
+    u.append(k);
+  </script>
+</body>
+</html>

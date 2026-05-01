@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    .add-to-cart{
+      background-color: rgb(255,216,20);
+      padding: 10px 35px;
+      border: none;
+      font-size: 18px;
+      font-weight: bold;
+      border-radius: 25px;
+
+    }
+    .request-now{
+      background-color: black;
+      border: none;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 8px;
+      font-size: 15px;
+
+    }
+    .schedule-for-later{
+      background-color: rgb(230,230,230);
+      border: none;
+      padding:10px 20px;
+      font-size: 15px;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+    .gaming-button,.music-button,.tech-button{
+      border: none;
+      background-color: rgb(230,230,230);
+      padding: 10px 15px;
+      font-size: 18px;
+      font-weight: medium;
+      margin-top: 20px;
+      border-radius: 5px;
+    }
+    .is-toggled{
+       background-color: black;
+       color: white;
+    }
+    .input-text{
+      padding: 10px 20px;
+      font-size: 20px;
+      margin-top: 20px;
+
+    }
+    .calculate-button{
+        background-color: green;
+        border: none;
+        padding:10px 20px;
+        border-radius: 5px;
+        font-weight: bold;
+        font-size: 15px;
+        margin-top:20px
+    }
+    .color-para{
+      color: red;
+    }
+    
+  </style>
+</head>
+<body>
+  <button class="add-to-cart">Add to Cart</button>
+  <button class="request-now">Request now</button>
+  <button class="schedule-for-later">Schedule for later</button>
+  <button class="js-button" onclick="func1()">Test</button>
+  <button class="gaming-button js2-button" onclick="func2('.js2-button')";>Gaming</button>
+  <button class="music-button js3-button" onclick="func2('.js3-button')";>Music</button>
+  <button class="tech-button js4-button" onclick="func2('.js4-button')";>Tech</button>
+
+  <input type="text" placeholder="cost of order" class="input-text" onkeydown="func4(event.key)">
+  <button class="calculate-button" onclick="func3()" ;>Calculate</button>
+  <p class="para"></p>
+  <p class="color-para"></p>
+  <script>
+    function func1(){
+      const buttonClass = document.querySelector('.js-button');
+
+      if(buttonClass.classList.contains('js-button')){
+        console.log('yes');
+      }
+      else{
+        console.log('no');
+      }
+    }
+    function func2(cls){
+      const buttonClass = document.querySelector(cls);
+      if(buttonClass.classList.contains('is-toggled')){
+        buttonClass.classList.remove('is-toggled');
+      }
+      else{
+        turnOffPreviousButton();
+        buttonClass.classList.add('is-toggled');
+      }
+    }
+    function turnOffPreviousButton(){
+      const previousButton = document.querySelector('.is-toggled');
+      if(previousButton){
+      previousButton.classList.remove('is-toggled');
+      }
+    }
+    function func3(){
+      
+       let element = document.querySelector('.input-text');
+       let cost = Number(element.value)*100;
+       document.querySelector('.para').innerHTML = '';
+       document.querySelector('.color-para').innerHTML = '';
+       if(cost < 0){
+        document.querySelector('.color-para').innerHTML =
+        'Error : cost cannot be less than $0'; 
+         return;      }
+       if(cost < 4000){
+        cost += 1000;
+       }
+       document.querySelector('.para').innerHTML = `Cost : $${cost/100}`;
+    }
+    function func4(ek){
+        if(ek === 'Enter'){
+           func3();
+        }
+    }
+  </script>
+</body>
+</html>

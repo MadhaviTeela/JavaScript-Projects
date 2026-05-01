@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <script src = 'jquery/jquery.js'></script>
+  <style>
+    .divi,.divi2{
+      width:300px;
+      height:300px;
+      background-color:darkred;
+    }
+    .divi2{
+      background-color:springgreen;
+    }
+  </style>
+</head>
+<body>
+  <!-- <h1 id="j">First Heading</h1> -->
+  <button id="fo">FadeOut</button>
+  <button id="fi">FadeIn</button>
+  <button id="ft">FadeToggle</button>
+  <button id="fadet">FadeTo</button>
+  <div class="divi">
+
+  </div>
+  <button id="sd">Slide Down</button>
+  <button id="su">Slide Up</button>
+  <button id="st">Slide Toggle</button>
+  <div class="divi2">
+
+  </div>
+  <!--JQuery Effects 
+      Effects to a webpage
+      fading,sliding,hide,show + Animations
+      $(selector).action()
+    hide(speed,callback)-optional parameters
+    speed-slow,fast,in milliseconds
+    callback-After performing current action,which function is to be called
+    Fading Effects
+    fadeIn()
+    fadeOut(
+    fadeToggle()
+    fadeTo(speed,opacity,callback)
+  )-->
+  <script>
+    $(document).ready(function(){
+      // $('#j').hide(5000,function(){
+      //   var para = document.createElement('p');
+      //   para.textContent = 'Hide Task Completed!';
+      //   document.body.appendChild(para);
+      // });
+      // $('#j').show(5000,function(){
+      //   alert('Paragraph is shown');
+      // });
+      $('#fo').click(function(){
+        $('.divi').fadeOut(3000,function(){
+          $('#fo').text('FadeOut Completed');
+          // alert('FadeOut Completed');
+        });
+      });
+      $('#fi').click(function(){
+        $('.divi').fadeIn(5000,function(){
+          $('#fi').text('FadeIn Completed');
+        });
+      });
+      $('#ft').click(function(){
+        $('.divi').fadeToggle(5000,function(){
+          $('#ft').text('FadeToggle Completed');
+        })
+      });
+     $('#fadet').click(function(){
+      $('.divi').fadeTo(5000,0.5,function(){
+        $('#fadet').text('Fade To');
+      })
+     });
+     $('#sd').click(function(){
+      $('.divi2').slideDown(5000,function(){
+        $('#sd').text('slided down');
+      });
+     });
+     $('#su').click(function(){
+      $('.divi2').slideUp(5000,function(){
+        $('#su').text('slided up');
+      });
+     });
+     $('#st').click(function(){
+      $('.divi2').slideToggle(3000,function(){
+        $('#st').text('slide Toggled');
+      });
+     });
+    });
+  </script>
+  
+</body>
+</html>

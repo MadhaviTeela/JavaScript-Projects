@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Validations</title>
+  <style>
+    div{
+      background-color: orange;
+      width:500px;
+    }
+    .pwd{
+      position: relative;
+    }
+    .hide-image{
+      margin-bottom: 0;
+      margin-top: 0;
+    }
+    /* .hide-image{
+      position: absolute;
+      right: 10px;
+    } */
+    .c{
+      background-color: aqua;
+    }
+  </style>
+</head>
+<body>
+  <center>
+    <div>
+      <form action="/jk.php" method="get" onsubmit="return validate()">
+      <table>
+        <h1>Registration Form</h1>
+        <tr><td>First Name:</td>
+             <td><input type="text" name="n" id="first">*
+            <label for="" id="invalid" style="color:red;visibility:hidden;">Invalid Data!!!</label></td>
+        </tr>
+
+        <tr><td>Password :</td>
+          <td><input type="password" name="pd" id="pwd" >
+            <!-- <img src="imagesfolder/hide.png" alt="" class="hide-image" width="25px" onclick="show()";> -->
+          </td>
+     </tr>
+     <tr><td>Show Password :</td><td><input type="checkbox" name="spwd" id = 'sp';></td></tr>
+        <!-- <tr><td>Second Name:</td>
+          <td><input type="text" name="sn" id="second"></td>
+     </tr>
+     <tr><td>Mobile Number:</td>
+      <td><input type="number" name="mb" id="mobile"></td>
+ </tr>
+ <tr><td>Branch:</td>
+  <td>CSE<input type="checkbox" name="" id="c1">
+      ECE<input type="checkbox" name="" id="c2">
+      MEC<input type="checkbox" name="" id="c3"></td>
+</tr
+<tr><td>Mobile Number:</td>
+  <td><input type="number" name="mb" id="mobile"></td>
+</tr -->
+        <tr><td></td><td><input type="submit" name="s" value="Register"></td></tr>
+      </table>
+    </form>
+    </div>
+  </center>
+  <img src="imagesfolder/boy-skates.jpg" alt="" onmouseover="change()" onmouseout="unchange()" onload="" id='skates' width=300px;>
+  <p id="para">Displayed Text Here</p>
+  <!-- <img src="imagesfolder/boy-skates2.jpeg" alt=""> -->
+  <!-- document.forms->It gives collection of forms present in the page
+  document.forms[0].first.value -->
+  <script>
+    var fname = document.getElementById('first');
+    //fname.addEventListener('input',upper);
+    function upper(){
+      fname.value = (fname.value).toUpperCase();
+    }
+    function validate(){
+      var fn = document.getElementById('first').value;
+      // var sn = document.getElementById('second').value;
+      // var mb = document.getElementById('mobile').value;
+      // var c1 = document.getElementById('c1').checked;
+      // || s.length<4 || mb.length!=10
+      if(fn.length<4 ){
+        // alert('invalid');
+        document.getElementById('first').style.border='5px solid red';
+        document.getElementById('invalid').style.visibility='visible';
+        return false;
+      }
+      // else{
+      //   // alert('It is valid');
+      //   return true;
+      // }
+      // if(!c1){
+      //   return false;
+      // }
+      // else{
+      //   return true;
+      // }
+    }
+    // var s = document.querySelector('.');
+    // function show(){
+    //   document.querySelector('.hide-image').src = 'imagesfolder/show.png';
+    // }
+    function eye(){
+      var s1 = document.getElementById('sp').checked;
+      if(s1){
+        document.getElementById('pwd').type = 'text';
+      }
+      else{
+        document.getElementById('pwd').type = 'password';
+      }
+      // cc();
+    }
+    function change(){
+       document.getElementById('skates').src='imagesfolder/boy-skates2.jpeg';
+    }
+    function unchange(){
+       document.getElementById('skates').src='imagesfolder/boy-skates.jpg';
+    }
+    function cc(){
+        document.getElementById('skates').style.border='5px solid red';
+    }
+    function display(){
+        var vd = document.getElementById('first').value;
+        document.getElementById('para').innerHTML = vd;
+    }
+    function bgChange(){
+      document.getElementById('first').style.backgroundColor='lightblue';
+    }
+    // function loading(){
+    //   alert('loading...');
+    // }
+    function resizing(){
+      alert("Don't resize!!");
+    }
+    var c = document.getElementById('sp');
+    c.addEventListener('click',eye);
+    c.addEventListener('click',cc);
+    var pwd = document.getElementById('first');
+    // pwd.addEventListener('keyup',display);
+    pwd.addEventListener('change',display);
+
+    pwd.addEventListener('focus',bgChange);
+    pwd.addEventListener('blur',validate);
+
+    //keyup-press
+    //keydown-release
+   window.addEventListener('resize',resizing);
+  </script>
+  <script>
+   let v = document.getElementById('skates').hasAttribute('src');
+   let w =  document.getElementById('skates').hasAttribute('title');
+   let x =   document.getElementById('skates').getAttribute('src');
+   let y =   document.getElementById('skates').getAttribute('id');
+    document.getElementById('skates').setAttribute('title','This is Skating');
+   document.getElementById('para').setAttribute('class','c');
+   console.log(document.getElementById('para').classList);
+  </script>
+</body>
+</html>

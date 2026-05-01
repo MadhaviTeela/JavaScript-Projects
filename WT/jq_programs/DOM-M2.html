@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <script src="jquery/jquery.js"></script>
+</head>
+<body>
+  <h1>JQuery DOM Manipulation</h1>
+  <ul>
+    <li>CSE</li>
+    <li>ECE</li>
+    <li>MECH</li>
+  </ul>
+  <input type="text" name="name" id="text">
+  <button class="sub">submit</button>
+  <button class="remove">Remove</button>
+  <script>
+    $(document).ready(function(){
+      $('.sub').click(function(){
+          var value = $('#text').val();
+          $('ul').append('<li>'+value+'</li>');
+
+      });
+      $('.remove').click(function(){
+        var value = $('#text').val();
+        // $('ul li').filter(true).remove(value);
+        $('ul li').filter(function(){
+          return $(this).text() === value;
+        }).remove();
+        
+        
+        
+      })
+    });
+  </script>
+</body>
+</html>

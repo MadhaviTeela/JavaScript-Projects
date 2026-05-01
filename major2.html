@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <style>
+*{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+body{
+    width: 100%;
+    background-color: aliceblue;
+    box-sizing: border-box;
+}
+.top_section{
+    width: 100%;
+    height: 70px;
+    background-color: #131a22;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+.top_section .img1{
+    width: 130px;
+    height: 60px;
+    margin:0 10px;
+    padding: 5px 10px;
+    border-radius: 3px;
+}
+.top_section{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.flex{
+    display: flex;
+    justify-content: center;
+}
+.flex span,i{
+    color: white;
+}
+.left_section{
+    flex: 0.18;
+    margin-right: 10px;
+    justify-content: space-between;
+}
+.map{
+    border: 1px solid transparent;
+    border-radius: 3px;
+}
+.map i{
+    margin-top: 17px;
+    padding-left:5px;
+    font-size: 17px;
+}
+.map div{
+    padding: 5px;
+    display: flex;
+    cursor: pointer;
+    flex-direction: column;
+}
+.map div span:first-child,.signin span:first-child{
+    font-weight: 400;
+    font-size: 13px;
+}
+.map div span{
+    font-weight: bold;
+}
+.right_top{
+    justify-content: space-between;
+    align-items: center;
+    margin-right: 10px;
+    flex:0.29
+}
+.search{
+    width: 100%;
+    background-color: white;
+    flex: 0.53;
+    border-radius: 5px;
+    display: flex;
+    margin: 0 10px;
+    align-items: center;
+    overflow: hidden;
+    justify-content: space-between;
+}
+.search input{
+    width: 80%;
+
+    font-size: 16px;
+    border-radius: 5px;
+    outline: none;
+    padding: 10px 2px;
+    border: none;
+
+}
+.search .fa-search{
+    color: black;
+    padding: 10px 15px;
+    cursor: pointer;
+    background-color: orange;
+    border-radius: 0 5px 5px 0;
+}
+ .search div{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-right: 1px solid gray;
+    background-color: rgb(236,234,234);
+    padding: 3px 0;
+    
+} 
+.search div span{
+    border-radius: 5px 0 0 5px;
+    color: black;
+    cursor: pointer;
+    font-size: 13px;
+    padding: 6px 5px;
+    
+}
+.search #dropdown{
+    width: 10px;
+}
+.lang i{
+    padding :0;
+    margin: 0;
+    color: gray;
+}
+.lang{
+    display: flex;
+    padding:5px;
+    justify-content: center;
+    align-items: flex-end;
+    border:1px solid transparent ;
+    border-radius: 3px;
+}
+.right_top img{
+    padding:4px;
+    margin:0;
+    padding-top:10px;
+
+}
+.signin{
+    display: flex;
+    flex-direction: column;
+    padding:3px 6px;
+    border:1px solid transparent;
+    border-radius: 3px;
+
+}
+.signin span{
+    display: inline-block;
+    width: 100%;
+    font-weight: bold;
+}
+.flex .acc span{
+    font-size: 15px;
+    font-weight: bold;
+    margin-right: 5px;
+}
+.fa-shopping-cart{
+    font-size:30px;
+}
+.ca{
+    font-size: 14px;
+    font-weight: bold;
+}
+.cart{
+    align-items:flex-end;
+    position:relative;
+    padding:5px 10px;
+    border:1px solid transparent;
+    border-radius:3px;
+}
+.cart p{
+    position: absolute;
+    font-weight: bolder;
+    color:black;
+    top:7px;
+    left:23px;
+
+}
+.cart:hover,.img1:hover,.im2:hover,.map:hover,.lang:hover,.signin :hover,.fa-search:hover,.search:hover,.search div:hover{
+    border:1px solid white;
+    border-radius: 3px;
+}
+
+    </style>
+    <script>
+        document.getElementById("searchForm").addEventListener("submit", function(event) {
+  event.preventDefault(); // Prevent form submission
+
+  // Get the search query from the input field
+  var searchQuery = document.getElementById("searchInput").value;
+
+  // Perform the search (you can customize this part)
+  alert("Performing search for: " + searchQuery);
+
+  // Clear the input field
+  document.getElementById("searchInput").value = "";
+});
+
+    </script>
+</head>
+<body>
+    <header>
+       <div class="top_section">
+        <div class="flex left_top">
+            <img  class="img1" src="images/amazon3.jpg" alt="logo" height="100px" width="100px">
+        
+        <div class=" flex map">
+            <i class="fas fa-map-marker"></i>
+            <div>
+             <span>Deliver to</span>
+             <span> India</span>
+            </div>
+        </div>
+        </div>
+        <div class="flex search">
+            <div>
+           <span>
+            <form>
+                <select name="dd" id="drop-down">
+                    <option value="All" selected>All</option>
+                    <option value="Amad" >Amazon Devices</option>
+                    <option value="Amaf" >Amazon Fashion</option>
+                    <option value="Appli" >Appliances</option>
+                    <option value="Apps" >Apps & Games</option>
+                    <option value="Beauty" >Beauty</option>
+                    <option value="Books" >Books & Stationary</option>                    
+                    <option value="Electronics" >Electronics</option>
+                    <option value="Computer" >Computers & Accessories</option>
+                    <option value="Furniture" >Furniture</option>
+                    <option value="Garden" >Garden & Outdoors</option>
+                    <option value="Gifts" >Gifts</option>
+                    <option value="Grocery" >Grocery</option>
+                    <option value="Health & Personal care" >Health & Personal care</option>
+                    <option value="Jewellery" >Jewellery</option>
+                    <option value="Musical Instruments" >Musical Instruments</option>
+                    <option value="Pet Supplies" >Pet Supplies</option>
+                </select>
+            </form>
+           </span>
+           
+            </div>
+            <input type="text" placeholder="search...">
+            <i class="fas fa-search"></i>
+        </div>
+        <div class="flex right_top">
+            <div class="flex lang"> 
+                <img  class="img2"   src="images/indianflag.jpg" alt="flag" height="50px" width="50px">
+                <i class="fas fa-caret-down"></i>
+            </div>
+            <div class="signin">
+                <span>Hello,Sign in</span>
+                <div class="flex acc">
+                    <span>Acconts & Lists</span>
+                    <i class="fas fa-caret-down"></i>
+                </div>
+            </div>
+            <div class="signin">
+                <span>Returns &</span>
+                <span>Orders</span>
+            </div>
+            <div class="flex cart">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="ca">Cart</span>
+                <p>0</p>
+            </div>
+        </div>
+       </div>
+    </header>
+   
+      
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <title>Document</title>
+  <style>
+    *{
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    .container{
+      height:1000px;
+      line-height: 30px;
+      padding:10px 20px;
+    }
+    h1{
+      color:firebrick;
+    }
+    #top,#middle,#bottom{
+      
+      padding: 10px 20px;
+      border-radius: 20px;
+      margin-bottom: 20px;
+    }
+    #top{
+      background-color: gainsboro;
+    }
+    #middle{
+      background-color:lightblue;
+    }
+    #bottom{
+      background-color: violet;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <a href="#" id="t">Click here to go to bottom</a>
+
+    <div id="top">
+      <h1>Top section</h1>
+      <p>Forests are a diverse ecosystem on Earth that includes trees, shrubs, grasses, and other plants. Trees and plants make up a large portion of the forest. Forests are essential not only for human beings but also for all animals. But we rarely understand the depth of its importance for our survival.Forests are a diverse ecosystem on Earth that includes trees, shrubs, grasses, and other plants. Trees and plants make up a large portion of the forest. Forests are essential not only for human beings but also for all animals. But we rarely understand the depth of its importance for our survival.</p>
+    </div>
+    <div id="middle">
+      <h1>Middle section</h1>
+      <p>Forests are a diverse ecosystem on Earth that includes trees, shrubs, grasses, and other plants. Trees and plants make up a large portion of the forest. Forests are essential not only for human beings but also for all animals. But we rarely understand the depth of its importance for our survival.Forests are a diverse ecosystem on Earth that includes trees, shrubs, grasses, and other plants. Trees and plants make up a large portion of the forest. Forests are essential not only for human beings but also for all animals. But we rarely understand the depth of its importance for our survival.</p>
+    </div>
+    <div id="bottom">
+      <h1>Bottom section</h1>
+      <p>Forests are a diverse ecosystem on Earth that includes trees, shrubs, grasses, and other plants. Trees and plants make up a large portion of the forest. Forests are essential not only for human beings but also for all animals. But we rarely understand the depth of its importance for our survival.</p>
+    </div>
+    <a href="#" id = 'b'>Click here to go to top</a>
+  </div>
+  <script>
+    $(document).ready(function(){
+      $('#t').click(function(){
+            $('#t').attr('href','#bottom');
+      });
+      $('#b').click(function(){
+        $('#b').attr('href','#top');
+      })
+    })
+  </script>
+</body>
+</html>

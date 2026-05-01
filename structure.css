@@ -1,0 +1,18 @@
+.model{
+    font-weight: bold;
+    font-size: 45px;
+    
+    margin-bottom: 5px;
+    
+}
+p{
+    text-align: center;
+    font-family: 'kanit';
+    margin-top: 0;
+}
+.order{
+    font-size:25px;
+}
+.order span{
+       text-decoration: underline;
+}

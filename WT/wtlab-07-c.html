@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <style>
+    *{
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    h1{
+      color: darkgreen;
+      text-align: center;
+      font-family: cursive;
+      font-size: 3rem;
+    }
+    body{
+      background: rgb(230,230,230);
+    }
+    .para{
+      line-height: 30px;
+    }
+    #p{
+      font-size: large;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Forest</h1>
+    <p class="para">Forests are a diverse ecosystem on Earth that includes trees, shrubs, grasses, and other plants. Trees and plants make up a large portion of the forest. Forests are essential not only for human beings but also for all animals. But we rarely understand the depth of its importance for our survival.Forests are a diverse ecosystem on Earth that includes trees, shrubs, grasses, and other plants. Trees and plants make up a large portion of the forest. Forests are essential not only for human beings but also for all animals. But we rarely understand the depth of its importance for our survival.</p>
+    <a href="" id = 'p'>Print</a>
+  </div>
+  <script>
+    $(document).ready(function(){
+      $('#p').click(function(){
+        window.print();
+        return false;
+      })
+    })
+  </script>
+</body>
+</html>

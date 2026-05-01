@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <button class="click-button" onclick="">CLICK</button>
+
+  <script>
+    const buttonElement = document.querySelector('.click-button');
+
+    const eventListener = () => {
+      console.log('clicks');
+    }
+    // .addEventListener() -lets us to run some code when we interact with the element.
+    // buttonElement.addEventListener('click',() => {
+    //   console.log('clicked');
+    // });
+   
+
+    buttonElement.addEventListener('click',eventListener);
+    buttonElement.removeEventListener('click',eventListener)
+    // buttonElement.removeEventListener('click',() => {
+    //   console.log('clicked');
+    // });
+
+    buttonElement.addEventListener('click',() => {
+      console.log('clicked2');
+    });
+
+    [1,-3,5].filter((value,index)=> {
+      if(value >= 0){
+        return true;
+     }
+     else{
+      return false;
+     }
+    });
+    /*creates a new array[]
+    return true,->put value in array
+    return false,->not put value in array*/
+    console.log([1,-3,5].filter((value,index)=> {
+      return value >= 0;
+    }));
+
+   console.log([1,1,3].map((value,index) => {
+      return value + 10;
+
+    }));
+
+    /*creates new array[]
+     whatever we return ->added to new array
+     transforms an array into another array*/
+   console.log([1,1,3].map(value => value + 10));  
+   /*Closure
+   -If a function has access to a value
+   -It will always have access to that value */
+  </script>
+</body>
+</html>

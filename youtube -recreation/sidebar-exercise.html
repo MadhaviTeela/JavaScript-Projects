@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            margin:0;
+            height: 3000px;
+            padding-top: 55px;
+            padding-left:120px;
+            background-color: rgb(96,96,96);
+        }
+        .header{
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+            height:55px;
+            position: fixed;
+            background-color: aqua;
+            top: 0;
+            left: 0;
+            right: 0;
+        }
+        .left,.right{
+            display: flex;
+            align-items: center;
+            justify-content: space-between; 
+        }
+        .left{
+            margin-left: 40px;
+        }
+        .left img{
+            width:50px;
+            height:50px;
+            border-radius: 25px;
+            margin-right: 20px;
+        }
+        .left div{
+            font-family: Arial, Helvetica, sans-serif;
+            font-weight: bold;
+        }
+        .right{
+            margin-right:40px;
+        }
+            .right .add-friend{
+                 color: white;
+                 background-color: rgb(40, 177, 231);
+                 border: none;
+                 border-radius: 5px;
+                 padding:10px 15px 10px 15px;
+                 font-family: Arial, Helvetica, sans-serif;
+                 font-size: 15px;
+                 
+            }
+            .right .message{
+                 color:rgb(100,100,100);
+                 
+                 border: none;
+                 border-radius: 5px;
+                 padding:10px 15px 10px 15px;
+                 margin-left: 20px;
+                 font-family: Arial, Helvetica, sans-serif;
+                 font-size: 15px;
+            }
+            .left-sidebar{
+                position: fixed;
+                background-color:rgba(0,0,0,0.5);
+            
+                top:56px;
+                left:0;
+                bottom:0;
+        
+                padding-top: 10px;
+                padding-left:10px;
+                padding-right:10px;
+            }
+            .left-sidebar img{
+                width:80px;
+                height:80px;
+                object-fit: cover;
+                border-radius: 40px;
+                margin-bottom: 20px;
+                
+            } 
+            .right-sidebar{
+                width:300px;
+                top:56px;
+                bottom:0;
+                right:0;
+                background-color: white;
+                position: fixed;
+            }
+           .info{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width:500px;
+            margin-bottom: 30px;
+        
+           }
+           .info div{
+            font-family: Arial, Helvetica, sans-serif;
+            color: white;
+            padding-top: 30px;
+            font-size: 24px;
+           }
+           .updates{
+            font-family: Arial, Helvetica, sans-serif;
+            color:grey;
+            font-size: 20px;
+            margin-bottom: 20px;
+            font-weight: bold;
+           }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="left">
+           <img src="cat.jpg" alt="">
+           <div>Oliver Cat</div>
+        </div>
+        <div class="right">
+             <button class="add-friend">Add Friend</button>
+             <button class="message">Message</button>
+        </div>
+    </div>
+    <div class="left-sidebar">
+        <div><img src="cat.jpg" alt=""></div>
+        <div><img src="cat.jpg" alt=""></div>
+        <div><img src="cat.jpg" alt=""></div>
+    </div>
+    <div class="right-sidebar"></div>
+    <div class="info">
+        <div>INFO</div>
+        <div>&#43;</div>
+    </div>
+    <div class="updates">&#x23; new-videos</div>
+    <div class="updates">&#x23; updates</div>
+    <div class="updates">&#x23; faq</div>
+</body>
+</html>

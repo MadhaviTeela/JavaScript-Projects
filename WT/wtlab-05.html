@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    body{
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    .number{
+      width: 300px;
+      height: 30px;
+      font-size: 20px;
+    }
+    .lbl{
+      font-size: 30px;
+    }
+    #msg{
+      color: red;
+      font-size: 20px;
+    }
+    div{
+      margin: 50px 30px;
+    }
+    button{
+      padding:8px 16px;
+      background-color: darkorange;
+      border: none;
+      font-size: 20px;
+      border-radius: 5px;
+    }
+    .result{
+      color: rgb(23,92,12);
+      font-size: 40px;
+      padding:6px 10px;
+      border: 4px dashed blue;
+      display: inline;
+      opacity: 0;
+    }
+  </style>
+</head>
+<body>
+  <div>
+  <label class="lbl">Number:</label>
+  <input type="number" min="0" max="999" placeholder="Enter a number(0-999)" class="number" id="inp">
+  <button class="btn">Covert to Text</button>
+  <p id="msg"></p>
+  <p class="result"></p>
+</div>
+  <script>
+    let num = document.getElementById('inp');
+    let convert = document.querySelector('.btn');
+    convert.addEventListener('click',validation);
+    function validation(){
+      let val = Number(num.value);
+      if (val < 0 || val > 999){
+       document.getElementById('inp').style.border = '3px solid red';
+       document.getElementById('msg').innerHTML = 'Invalid number!!Number should be 0 to 999';
+      }
+      else{
+        words(val);
+      }
+    }
+    function words(number){
+        let onetotwenty = ['zero','one','two','three','four','five','six','seven','eight','nine','ten','eleven','twelve','thirteen','fourteen','fifteen','sixteen','seventeen','eighteen','nineteen'];
+        let tens = ['','','twenty','thirty','forty','fifty','sixty','seventy','eighty','ninety','hundred'];
+        let numbers = number.toString();
+        let length = numbers.length;
+        let result = '';
+        if(length == 1){
+          result += onetotwenty[Number(numbers)];
+        }
+        else if(length == 2){
+          if(numbers[0]==1){
+            let i = Number(numbers);
+            result += onetotwenty[i];
+          }
+          else{
+            result += tens[numbers[0]]+' ';
+            if(numbers[1]!=0){
+              result += onetotwenty[numbers[1]];
+            }
+           }
+          
+          }
+          else{
+             result += onetotwenty[numbers[0]]+' hundred ';
+             if(numbers[1]==1){
+            let i = Number(numbers);
+            result += onetotwenty[i];
+          }
+          else{
+            result += tens[numbers[1]]+' ';
+            if(numbers[2]!=0){
+              result += onetotwenty[numbers[2]];
+            }
+           }
+        }
+        document.querySelector('.result').innerHTML = result;
+        document.querySelector('.result').style.opacity = 1;
+      }
+</script>
+</body>
+</html>

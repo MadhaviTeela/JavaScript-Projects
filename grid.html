@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .grid{
+            display: grid;
+            grid-template-columns: auto auto auto;
+            grid-column-gap: 20px;
+            grid-row-gap: 20px;
+
+
+        }
+        h1{
+            text-align: center;
+            font-family:'Courier New', Courier, monospace;
+            color:blue;
+            font-style:oblique;
+            background-color: lightcoral;
+        }
+        .item:hover{
+             border: 1px dashed black; 
+             opacity:0.7;
+             box-shadow: 10px 10px 2px 2px red;
+
+        }
+        .circle{
+            width:100px;
+            height:100px;
+             border-radius: 30%;
+            background-color: blue;
+            transition: width 2s,height 2s,transform 2s;
+            transition-delay: 1s;
+           
+        }
+        .circle:hover{
+            width: 150px;
+            height: 150px;
+            transform: rotate(180deg);
+            box-shadow: 2px 2px 0px 2.5px black;
+        }
+        h2{
+            color: green;
+            font-family: monospace;
+            font-weight: bolder;
+            font-size: 2.5em;
+        }
+    </style>
+</head>
+<body>
+    <h1>Gallery</h1>
+    <div class="grid">
+        <div class="item"><img src="images/wd.jpeg" height="100px" width="150px"></div>
+        <div class="item"><img src="images/wd.jpeg" height="100px" width="150px"></div>
+        <div class="item"><img src="images/wd.jpeg" height="100px" width="150px"></div>
+        <div class="item"><img src="images/wd.jpeg" height="100px" width="150px"></div>
+        <div class="item"><img src="images/wd.jpeg" height="100px" width="150px"></div>
+        <div class="item"><img src="images/wd.jpeg" height="100px" width="150px"></div>
+        <div class="item"><img src="images/wd.jpeg" height="100px" width="150px"></div>
+        <div class="item"><img src="images/wd.jpeg" height="100px" width="150px"></div>
+        <div class="item"><img src="images/wd.jpeg" height="100px" width="150px"></div>
+        
+        
+    </div>
+    <h2>Transition  + Transform</h2>
+    <div class="circle"></div>
+</body>
+</html>

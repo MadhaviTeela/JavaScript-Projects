@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Foldit&family=Pacifico&family=Permanent+Marker&family=Playfair&family=Playfair+Display:ital,wght@1,700&display=swap"
+        rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Foldit&family=Lobster&family=Pacifico&family=Permanent+Marker&family=Playfair&family=Playfair+Display:ital,wght@1,700&family=Rubik+Puddles&family=Satisfy&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            text-decoration: none;
+            box-sizing: border-box;
+            text-decoration: none;
+        }
+
+        .nav {
+            position: fixed;
+            width: 100%;
+            background-color: indigo;
+            padding: 15px;
+             
+
+
+
+        }
+
+        .nav .size {
+            display: flex;
+            align-items: center;
+        }
+
+        .size {
+
+            max-width: 1300px;
+            padding: 0 30px;
+            margin: auto;
+        }
+
+        .port {
+            margin: 0px;
+            padding: 22px;
+            padding-left: 0%;
+            color: whitesmoke;
+            font-family: 'Permanent Marker', cursive;
+            font-size: 30px;
+
+
+        }
+
+        .port:hover {
+            color: black;
+            text-decoration: underline;
+            text-decoration-color: orangered;
+            text-decoration-thickness: 2px;
+
+
+        }
+
+        .navigation {
+            display: flex;
+            list-style-type: none;
+            padding: 20px;
+            padding-left: 10%;
+            margin: 0;
+            border-radius: 15px;
+        }
+
+        li {
+            float: right;
+        }
+
+        li a {
+            text-decoration: none;
+            display: inline-block;
+            padding: 8px 20px;
+            color: white;
+            margin-left: 25px
+        }
+
+        li a:hover {
+            background-color: indianred;
+            color: white;
+            border-radius: 20px;
+            padding: 10px;
+        }
+
+        .logo {
+            margin: 20px;
+            padding: 0px;
+            padding-left: 0%;
+            margin-left: 150px;
+
+        }
+
+        #home .size {
+            display: flex;
+        }
+
+        #home .intro{
+    
+            padding-left: 20%;
+            display: inline;
+        
+        } 
+
+        .nme {
+            margin-top: 10px;
+            font-family: Playfair;
+        }
+
+        .image {
+
+            margin-left: 200px;
+
+        }
+
+        #home {
+            display: flex;
+            background-color: whitesmoke;
+            height: 100vh;
+            min-height: 500px;
+
+
+        }
+
+        #home .size {
+            margin: auto 0 auto 40px;
+        }
+
+        .in {
+            font-size: 27px;
+            color: black;
+        }
+
+        #home .intro .nme {
+            font-size: 50px;
+            font-weight: bold;
+            color: indigo;
+            margin-left: 3px;
+        }
+
+        .qu {
+            font-size: 27px;
+            margin: 5px 0;
+        }
+
+        .qu span {
+            color: indigo;
+            font-weight: bold;
+        }
+
+        .intro .nme:hover {
+            color: crimson;
+            text-shadow: 2px 2px 3px black;
+        }
+
+        .intro button,.sect button,.contact button,.work button {
+            background-color: indigo;
+            color: white;
+            width: 100px;
+            height: 30px;
+            border-radius: 10px;
+        }
+
+        .intro button:hover,.sect button:hover,.contact button:hover,.work button:hover{
+            background-color: black;
+            transform: scale(1.1);
+        }
+        .work button{
+            margin-top: 30px;
+        }
+
+        #about .size {
+            display: flex;
+        }
+        #about img{
+            margin-left: 15%;
+        }
+
+        .abt {
+            font-family: Playfair;
+            font-size: 60px;
+            font-weight: bold;
+            color: black;
+            margin: 5opx;
+        }
+        .cn .abt{
+            font-size: 40px;
+        }
+        .cn .abt:hover{
+            color: crimson;
+            text-shadow: 2px 2px 3px black;
+        }
+        .abt_ex{
+            color: indigo;
+            text-decoration:overline;
+            text-decoration-thickness:3px;
+            font-size: large;
+            font-weight: bolder;
+            font-family: Playfair;
+            margin-left: 11%;
+        }
+        .sect{
+            margin-left: 10%;
+            height:50vh;
+            margin-top: 7%;
+        }
+        .head{
+            font-family: Playfair;
+            font-size: 40px;
+            font-weight:bold ;
+        }
+        .skills{
+        
+            background-color: whitesmoke;
+            height: 10vh;
+            min-height: 500px;
+            
+            width: fit-content;
+           
+
+        }
+        .my_skills{
+            display: grid;
+            grid-template-columns: 30% 30% 30%;
+            grid-column-gap:20px;
+            margin: auto;
+            justify-content: space-between;
+        }
+        .title{
+            font-family:Playfair;
+            color: indigo;
+            font-weight: bold;
+            font-size: 50px;
+        
+            margin-top: 5%;
+
+        }
+        .title_ex{
+            color:black;
+            text-decoration:overline;
+            text-decoration-thickness:3px;
+            font-size: 30px;
+            font-weight: bolder;
+            font-family: Playfair;
+        }
+        .html,.c,.python{
+            border:2px solid transparent;
+            background-color:rgb(209, 188, 188);
+            border-radius: 10px;
+        }
+        .my_skills .hea{
+            color:indigo;
+            font-family: Pacifico;
+            font-weight: bold;
+            font-size: 25px;
+        }
+        .my_skills p{
+            font-family: Playfair;
+            font-weight:normal;
+            font-size: large;
+        }
+        .html:hover,.c:hover,.python:hover{
+            background-color:rgb(133, 77, 173);
+            color:white;
+        }
+        .hea:hover{
+            color: black;
+        }
+        .contact .abt_ex{
+            margin-left: 2%;
+            font-size: 20px;
+        }
+        .cn{
+            text-align: center;
+        }
+        .box{
+            margin-left: 40%;
+
+        }
+        .box p{
+            font-family: Playfair;
+            font-weight: bold;
+            font-size: 30px;
+            color: indigo;
+            
+        }
+        .box p:hover{
+            color: crimson;
+            text-shadow: 2px 2px 3px black;
+        }
+        .box form{
+            width: 400px;
+            margin-right: 100px;
+            border: 2px solid transparent;
+           background-color:rgb(209, 188, 188);
+           border-radius: 10px;
+
+        }
+        .my_work{
+            font-family: Playfair;
+            color:indigo;
+            font-size: 40px;
+            font-weight: bold;
+           
+        }
+        .ft{
+            font-family: Satisfy;
+            font-weight: bold;
+            color: indigo;
+            font-size:25px
+        }
+        .gal{
+            display: grid;
+            grid-template-columns: 100px 100px 100px;
+            grid-column-gap:200px;
+            margin-left: 20%;
+        }
+        .work{
+        
+        background-color:white;
+        height: 10vh;
+        min-height: 500px;
+        }
+        .contact{
+        
+        background-color: whitesmoke;
+        height: 20vh;
+        min-height: 500px;
+        }
+        /* .sp{
+            font-size:50px ;
+        } */
+
+        @media(max-width:991px) {
+            .size {
+                padding: 0 50px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="nav">
+        <div class="size">
+            <div class="ani">
+                <img class="logo" src="images/port1.jpg" alt="logo" height="45px" width="45px">
+            </div>
+            <p class="port">Portfolio</p>
+            <ul class="navigation">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#work">work</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+    <div id="home">
+        <div class="size">
+            <div class="intro">
+                <div class="in">Hello,my name is</div>
+                <div class="nme">Madhavi Teela</div>
+
+                <div class="qu"><span>python</span> programmer</div><br>
+                <button type="button">Hire me</button>
+            </div>
+            <img class="image" src="images/mine.jpg" alt="image" height="200px" >
+
+        </div>
+
+    </div><br><br>
+    <div id="about">
+        <div class="size">
+        <img src="images/mine.jpg" alt="about image" width="200px" height="200px">
+        <div class="sect">
+            <div class="abt">About</div>
+            <div class="abt_ex">who I am</div>
+            <div class="head">I'm Madhavi Teela , web designer</div>
+            <p class="abtsect">I am B.Tech 1st year student.I know HTML , CSS,python and C programming language. </p><br>
+            <button type="button">Download CV</button>
+        </div>
+        </div>
+    </div><br><br>
+    <center>
+    <div class="skills">
+        <div class="title">My Skills
+        <div class="title_ex">I'm <span>good</span> at</div></div><br><br>
+       <center>
+        <div class="my_skills">
+        <div class="html">
+            <p class="hea">HTML</p>
+            <p>I am good at html.I did many aasignments and some minor projects</p>
+        </div>
+        <div class="c">
+            <p class="hea">CSS</p>
+            <p>I am good at css.I did many aasignments and some minor projects</p>
+          </div>
+         <div class="python">
+            <p class="hea">Python</p>
+            <p>I am good at python programs.I did many aasignments and some minor projects</p>
+         </div>
+         
+        </div>
+        </center>
+    </div>
+</center>
+<center>
+    <div class="work">
+        <div class="my_work">My Work</div><br><br>
+        <center>
+        <div class="gal">
+        <div class="item"><img src="images/wd.jpeg" height="200px" width="200px"></div>
+        <div class="item"><img src="images/py.jpeg" height="200px" width="200px"></div>
+        <div class="item"><img src="images/canva.jpeg" height="200px" width="200px"></div></div>
+        </center>
+        <button type="button">Read more</button>
+    </div>
+</center><br><br>
+<div class="contact">
+    <div class="cn">
+    <div class="abt">Contact me</div>
+    <div class="abt_ex">get in touch</div>
+    </div><br><br>
+    <div class="box"><p>Message me</p><br>
+    <form>
+        <input type="text" placeholder="Name" />
+        <input type="email" placeholder="Email"/><br><br>
+        <input type="text" placeholder="Subject" size="50"/><br><br>
+        
+            <textarea name="text" cols="30" rows="5" name="Message"> Message
+            </textarea><br><br>
+        
+    </form><br>
+    <button type="button"> Send Message</button>
+    </div>
+</div>
+<center>
+<div class="footer">
+    <div class="ft">Madhavi Teela</div>
+  <a href="https://en.wikipedia.org/wiki/Facebook"><img src="images/fb.jpeg" height="50px" width="80px"></a>
+  <a href="https://en.wikipedia.org/wiki/Instagram"><img src="images/ins.jpeg" height="50px" width="50px"></a>
+  <a href="https://en.wikipedia.org/wiki/Twitter"><img src="images/twi.jpeg" height="50px" width="50px"></a>
+</div>
+</center>
+</body>
+
+</html>

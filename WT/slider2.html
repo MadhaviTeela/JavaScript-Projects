@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Carousel</title>
+<style>
+  .carousel {
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+  }
+  .carousel-container {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+  }
+  .carousel-item {
+    flex: 0 0 100%;
+  }
+  .carousel-nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    box-sizing: border-box;
+  }
+  .carousel-prev, .carousel-next {
+    cursor: pointer;
+  }
+</style>
+</head>
+<body>
+
+<div class="carousel">
+  <div class="carousel-container">
+    <div class="carousel-item"><img src="imagesfolder/19.jpg" alt="Image 1"></div>
+    <div class="carousel-item"><img src="imagesfolder/image1.jpg" alt="Image 2"></div>
+    <div class="carousel-item"><img src="imagesfolder/4.jpg" alt="Image 3"></div>
+    <!-- Add more carousel items as needed -->
+  </div>
+  <div class="carousel-nav">
+    <div class="carousel-prev">&#10094;</div>
+    <div class="carousel-next">&#10095;</div>
+  </div>
+</div>
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+<script>
+$(document).ready(function(){
+  var slideWidth = $('.carousel-item').width();
+  var totalItems = $('.carousel-item').length;
+  var currentIndex = 0;
+  
+  function showItem(index) {
+    currentIndex = index;
+    $('.carousel-container').css('transform', 'translateX(' + (-slideWidth * currentIndex) + 'px)');
+  }
+  
+  function nextItem() {
+    currentIndex = (currentIndex + 1) % totalItems;
+    showItem(currentIndex);
+  }
+  
+  function prevItem() {
+    currentIndex = (currentIndex - 1 + totalItems) % totalItems;
+    showItem(currentIndex);
+  }
+  
+  $('.carousel-next').click(nextItem);
+  $('.carousel-prev').click(prevItem);
+  setInterval(nextItem, 3000);
+
+});
+</script>
+
+</body>
+</html>

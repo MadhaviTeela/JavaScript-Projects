@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    .container{
+      width:100%;
+      margin-left: 20px;
+      position: relative;
+    }
+    .image{
+      animation-name: example;
+      animation-duration: 5s;
+      animation-timing-function: ease-in-out;
+      animation-delay: 1s;
+      animation-direction: normal;
+      /* animation-play-state: paused; */
+      animation-fill-mode: both;
+      animation-iteration-count: infinite;
+    }
+     /* .image:hover{
+      transform: translateX(1200px);
+    }  */
+    .image:hover{
+      animation-play-state: paused;
+    }
+    .lines{
+      border:4px dashed;
+      margin-top: 0;
+      height: 0;
+      width: 100%;
+      position: absolute;
+      bottom : 1.2px;
+    }
+   
+   @keyframes example{
+    from{
+      transform: translateX(-300px);
+    }
+    to{
+      transform: translateX(1300px);
+    }
+   }
+  </style>
+</head>
+<body>
+  <div class="container">
+  <img class="image" src="imagesfolder/boy-skates.jpg" alt="" height="250px" width="250px">
+  <div class="lines"></div>
+     
+  </div>
+</body>
+</html>

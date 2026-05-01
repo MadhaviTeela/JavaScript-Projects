@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Objects</title>
+</head>
+<body>
+  <script>
+    const product = {
+      name : 'md',
+      price : 1090
+    };
+    console.log(product);
+    console.log(product.name);
+    console.log(product.price);
+
+    product.name = 'cotton socks';
+    console.log(product);
+
+    product.newProperty = true;
+    console.log(product);
+
+    delete product.newProperty;
+    console.log(product);
+
+    const product2 = {
+      name : 'shirt',
+      ['delivery-time'] : '1 day',
+      rating : {
+        stars : 4.5,
+        count : 87
+      },
+      fun : function function1(){
+        console.log('function inside object');
+      }
+
+    };
+    console.log(product2);
+    console.log(product2.name);
+    console.log(product2['delivery-time']);
+    console.log(product2);
+    console.log(product2.rating);
+    console.log(product2.rating.stars);
+    product2.fun();
+    console.log(typeof console);
+    console.log(typeof console.log);
+   console.log(JSON.stringify(product2));
+   console.log(typeof JSON.stringify(product2));
+   const jsonString= JSON.stringify(product2);
+   console.log(JSON.parse(jsonString));
+   console.log('hello'.length);
+   console.log('hello'.toUpperCase());
+   const object1 = {
+    message : 'hello',
+   }
+   const object2 = object1;
+   object1.message = 'Good job!';
+   const object3 = {
+    message : 'Good job!',
+   }
+   console.log(object3 === object1);
+   console.log(object2 === object1);
+   const object4 = {
+    message : 'Good job!',
+    price : 799
+   }
+
+  //  const message = object4.message;
+  //  const { message } = object4; //destruction property
+  //  console.log(message);
+   const { message,price } = object4;
+   console.log(price);
+
+
+   const object5 = {
+     // message : message
+     message //shorthand property
+    }
+   console.log(object5);
+    
+   const object6 = {
+     // message : message
+     message,
+    //  method : function fun1(){
+    //     console.log('method');
+    //  }
+    method(){
+      console.log('method');         //shorthand method
+    }
+    };
+    console.log(object6);
+    object6.method();
+
+
+    //OBJECTS EXERCISES
+    let product1 = {
+      name : 'basketball',
+      price : 2095
+    }
+    console.log(product1);
+    product1.price += 500;
+    console.log(product1);
+    product1['delivery-time'] = '3 days';
+    console.log(product1);
+
+    let product5 = {
+      name : 'basketball',
+      price : 2095
+    }
+    console.log(funny(product1,product5));
+    function funny(p1,p2)
+    {
+       if(p1.price < p2.price)
+       {  return p1;  }
+       else
+       {  return p2;  };
+    }
+
+    let sstr = 'Good Morning';
+    console.log(sstr.toLowerCase());
+    console.log(sstr.concat(sstr));
+    console.log(sstr.repeat(3));
+  </script>
+</body>
+</html>

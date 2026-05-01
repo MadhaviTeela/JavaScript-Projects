@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="lists.css">
+  <title>Document</title>
+  <base href="" target="_blank">
+  <style>
+    body{
+      height:2000px;
+      /* background-image: url("imagesfolder/bg.jpg");
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position: center; */
+      /* background-attachment: fixed; */
+      background: cadetblue url('imagesfolder/bg2.jpg') no-repeat fixed center right;
+    }
+    h1{
+      color:darkred;
+      font-size: 40px;
+      text-align :center;
+      margin-top :0;
+    }
+    .container{
+      width : 800px;
+      height : 1000px;
+      background-color:lightpink;
+      /* background-image: url("imagesfolder/bg2.jpg");
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position: center; */
+      border-style : solid double solid double;
+      border-color: red green;
+      border-width: 5px 10px;
+      border-radius: 50px;
+      padding-left : 20px;
+      padding-right: 10px;
+      padding-top: 20px;
+      padding-bottom: 20px;
+      margin-left : 20px; 
+      margin-bottom : 30px; 
+      margin-top: 25px;
+      /* outline-style:double ;
+      outline-color: black; */
+      /* outline : 5px solid black; */
+      /* margin : auto; */
+    }
+    b{
+      font-size:20px;
+      color: rgb(15, 62, 77);
+      text-decoration: underline;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      word-spacing: 5px;
+      text-shadow: 3px 2px 3px  rgb(45,153,184); 
+      /* box-shadow: 3px 2px 3px black; */
+      font-family: 'Courier New', Courier, monospace;
+      font-style: oblique;
+    }
+    .para{
+      color: darkred;
+      /* text-align: justify; */
+      /* text-indent: 20px; */
+      direction : ltr;
+      font-size: 20px;
+    }
+    .para1,.para2{
+      border: 1px solid green;
+      padding: 5px 10px;
+      margin-bottom : 10px;
+      margin-left: inherit;
+    }
+    .nav a{
+      color: white;
+      font-weight :bold;
+      padding: 15px 25px;
+      border : 1px solid;
+      margin-bottom: 20px;
+      background-color: chocolate;
+      font-size: 20px;
+      text-decoration: none;
+      border-radius : 5px;
+      display: inline-block;
+      width:80px;
+      height:30px;
+    }
+    .nav a:link{
+      color:blue;
+
+    }
+    .nav a:visited{
+      color:bisque;
+    }
+    .nav a:hover{
+      color:darkslategray;
+      background-color: blanchedalmond;
+    }
+    .nav a:active{
+      color: green;
+    }
+    .image{
+      text-align: center;
+      opacity:0.5;
+    }
+    .image:hover{
+       /* outline: 1px solid red; */
+       opacity : 1.0;
+      color:aqua 
+    }
+    .text-para{
+      height:150px;
+      width:700px;
+      /* background-color: cornflowerblue; */
+      border-radius: 10px;
+       /* opacity: 0.5;  */
+       background: rgba(0, 0, 255, 0.5);
+    }
+    .text-para .para4{
+      font-size: 30px;
+      text-indent: 20px;
+      padding-top: 10px;
+    }
+    .text-para .para4:hover{
+      color: white;
+    }
+    .position-property{
+      height:200px;
+      width:400px;
+      border:1px solid red;
+      padding:10px; 
+      margin:10px;
+    }
+    .nested-position{
+      border: 1px dashed blue;
+      margin:10px;
+      padding:10px;
+      position : fixed;
+      top : 450px;
+      left : 500px;
+    }
+    .fixed-pos{
+      font-size:30px;
+      font-weight : bold;
+    }
+    .fixed-img{
+      position: fixed;
+      bottom:0px;
+      right:0px;
+    }
+    .footer{
+      position : fixed;
+      bottom : 0px;
+      left:0;
+      right:0;
+      height:50px;
+      background-color: darksalmon;
+      font-weight: bold;
+      font-size: 20px;
+      font-family: cursive;
+      text-align: center;
+      text-decoration: overline;
+      margin: auto;
+      color:darkred;
+      text-decoration-color: black;
+      text-decoration-thickness: 3px;
+    }
+    .sticky-pos{
+      position:-webkit-sticky;
+      position: sticky;
+      top:100px;
+      height:25px;
+      width:1060px;
+      background-color: goldenrod;
+      text-align: center;
+    }
+    .relative-pos{
+      border: 1px solid green;
+      position: relative;
+      top:100px; 
+      left:40px; 
+    }
+    .nested-nested{
+      position: relative;
+      border: 1px solid rgb(255, 104, 104);
+      background-color: aliceblue;
+      font-size: 25px;
+      height: 100px;
+      width:400px;
+    }
+    .absolute-pos{
+      /* height: 100px; */
+      /* width:100px; */
+        border: 1px solid cyan;
+        background-color: hotpink;
+        position : absolute;
+       top:0;
+        right:0;
+    }
+
+  </style>
+</head>
+<body class="bd" link="blue" alink="red" vlink="green">
+  <!--border-style:4/2/3.
+  3-top,bottom,right & left
+border-color-red green(bottom & top,right & left )
+outline-used for debugging
+        to know where the html element is active/focused
+        it doesn't occupy any space but just overlaps over the existing element-->
+        <!--Pseudo classes
+        1)link
+        2)visited
+        3)hover
+        4)active-->
+  <h1>Welcome guys!</h1>
+  <a href="#" id="top"></a>
+  <div class="nav">
+    <a href="index.html">Home</a>
+    <a href="wtlab1.html">Signup</a>
+    <a href="#">Nothing</a>
+    <a href="#">Gallery</a>
+  </div>
+  <div nav-lists>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="wtlab1.html">Signup</a></li>
+      <li><a href="#">Nothing</a></li>
+      <li><a href="images.html">Gallery</a></li>
+    </ul>
+  </div>
+  <div class="container">
+    <h1>Text and Font Effects</h1>
+    <b>Computer Science and Engineering</b>
+    <p class="para1">Paragraphs are the building blocks of papers.</p>
+    <p class="para2">Paragraphs are the building blocks of papers.</p>
+
+    <p class="para">Paragraphs are the building blocks of papers. Many students define paragraphs in terms of length: a paragraph is a group of at least five sentences, a paragraph is half a page long, etc. In reality, though, the unity and coherence of ideas among sentences is what constitutes a paragraph.</p>
+    <div class="image">
+      <img src="imagesfolder/bg2.jpg" alt="" width="300px" height="250px"></div>
+      <div class="text-para">
+        <p class="para4">Rajiv Gandhi University of Knowledge technologies</p>
+      </div>
+    </div>
+    <div class="sticky-pos">
+        Navigation bar
+    </div>
+    <div class="container">
+      <h1>Text and Font Effects</h1>
+      <h3>Position property</h3>
+      <div class="position-property">Branches of RGUKT Nuzvid
+    <div class="relative-pos">Relative Position Property</div>
+      
+        <div class="nested-position">
+        <p class="fixed-pos">CSE,ECE,MECH,....</p>
+       <a href="#top"> <img title="move to top" class="fixed-img" src="imagesfolder/bg.jpg" width="100px" height="100px" alt=""></a>
+      </div>
+      <div class="nested-nested">
+        <p class="absolute-pos">Absolute position Example</p>
+      </div>
+    </div>
+    <div class="footer">&copy; MADHAVI TEELA...</div>
+      <b>Computer Science and Engineering</b>
+      <p class="para1">Paragraphs are the building blocks of papers.</p>
+      <p class="para2">Paragraphs are the building blocks of papers.</p>
+  
+      <p class="para">Paragraphs are the building blocks of papers. Many students define paragraphs in terms of length: a paragraph is a group of at least five sentences, a paragraph is half a page long, etc. In reality, though, the unity and coherence of ideas among sentences is what constitutes a paragraph.</p>
+      <div class="image">
+        <img src="imagesfolder/bg2.jpg" alt="" width="300px" height="250px"></div>
+        <div class="text-para">
+          <p class="para4">Rajiv Gandhi University of Knowledge technologies</p>
+        </div>
+      </div>
+      
+      
+      <div class="container">
+        <h1>Text and Font Effects</h1>
+        <b>Computer Science and Engineering</b>
+        <p class="para1">Paragraphs are the building blocks of papers.</p>
+        <p class="para2">Paragraphs are the building blocks of papers.</p>
+    
+        <p class="para">Paragraphs are the building blocks of papers. Many students define paragraphs in terms of length: a paragraph is a group of at least five sentences, a paragraph is half a page long, etc. In reality, though, the unity and coherence of ideas among sentences is what constitutes a paragraph.</p>
+        <div class="image">
+          <img src="imagesfolder/bg2.jpg" alt="" width="300px" height="250px"></div>
+          <div class="text-para">
+            <p class="para4">Rajiv Gandhi University of Knowledge technologies</p>
+          </div>
+        </div>
+        
+        
+      
+    
+
+ 
+</body>
+</html>

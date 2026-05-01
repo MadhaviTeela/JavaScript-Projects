@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tooltip</title>
+
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</head>
+<body>
+  <div class="container" mt-3>
+    <h3>Tooltip Example</h3>
+    <p>Tooltips must be initialized with jQuery: select the specified element and call the tooltip() method.</p>
+    <a href="#" data-toggle="tooltip" title="Hooray">Hover over me</a>
+
+    <h3>PopOver Example</h3>
+    <p>PopOver must be initialized with jQuery: select the specified element and call the popover() method.</p>
+    <a href="#" data-toggle="popover" title="Popover Header" data-content = 'Some content inside the popover'>Toggle popover</a>
+
+    <h2>Alerts</h2>
+    <p>The button with class='close' and data-dismiss='alert' is used to close the alert box.</p>
+    <p>The alert-dismissable class adds some extra padding to the close button.</p>
+    <div class="alert alert-primary">
+      <button type="button" class="close" data-dismiss="alert">x</button>
+      <strong>Success!</strong>this alert box could indicate a successful or positive action.
+    </div>
+  </div>
+  <script>
+    $(document).ready(function(){
+      $('[data-toggle=tooltip]').tooltip();
+      $('[data-toggle="popover"]').popover();
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    
+    <title>Document</title>
+</head>
+<body>
+    <h1>Operators</h1>
+    <h2>Arithmetic Operators</h2>
+    <script>
+       let x=2;
+       let y=9;
+       let z=x+y;
+       document.write(z);
+       let z2=x-y;
+       document.write(z2);
+       let z3=x*y;
+       document.write(z3);
+       let z4=x/y;
+       document.write(z4);
+       var x1=25;
+       var y1=5;
+       let z5=x1%y1;
+       document.write(z5);
+       let z6=x++;
+       document.write(z6);
+       let z7=--y;
+       document.write(z7)
+
+    </script>
+     <h2>Assignment Operators</h2>
+     <script>
+        let a=5;
+        a+=5;
+        document.write(a);
+        let b=6;
+        b-=5;
+        document.write(b);
+        let a3=50;
+        a3*=5;
+        document.write(a3);
+        let a4=100;
+        a4/=5;
+        document.write(a4);
+        let a5=500;
+        a5%=55;
+        document.write(a5);
+        let a6=4;
+        a6**=2;
+        document.write(a6);
+
+     </script>
+     <h2>Comparison Operators</h2>
+     <script>
+        let p = 45;
+        let q = 90;
+        document.write(p==q);
+        document.write(p!=q);
+        let s = 1;
+        let t = 1;
+        document.write(s===t);
+        document.write(p>q);
+        document.write(p<q);
+        document.write(p>=q);
+        document.write(p<=q);
+
+
+     </script>
+     <h2>String Operators</h2>
+     <script>
+        var s1="hello";
+        var s2="world";
+        document.write(s1+s2);
+        s1+=s2;
+        document.write(s1);
+        s1="hello";
+        s2=5;
+        document.write(s1+s2);
+        var s11="5";
+        var s22=10;
+        document.write(s11+s22);
+
+     </script>
+     <h2>Logical Operators</h2>
+     <script>
+        let al= 5;
+let bl = 10;
+let result = (a > 0) && (b > 0);
+document.write(result); 
+let a1= 5;
+let b1 = 0;
+let res = (a > 0) || (b > 0);
+document.write(res); 
+let a2 = 5;
+let res2=!(a2==0);
+document.write(res2);
+
+
+
+     </script>
+     <h2>Bitwise Operators</h2>
+     <script>
+        let bit1 = 5;
+        let bit2 = 10;
+        document.write(bit1&bit2);
+        
+        document.write(bit1|bit2);
+        document.write(~bit1);
+        document.write(bit1^bit2);
+        document.write(bit1<<1);
+        document.write(bit2>>1);
+     </script>
+      <h2>Ternary Operators</h2>
+      <script>
+         let num1 = 500;
+         let num2 = 1000;
+         let res9 = num1>num2?true:false;
+         document.write(res9);
+         let res10 = num1%5==0 && num2%5==0?true:false;
+         document.write(res10);
+         let res11 = num2>num1 || num2%2?true:false;
+         document.write(res9);
+         let res12 = num1%2?num1+"is odd number":num1+"is even number";
+         document.write(res12);
+      </script>
+     <h2>Type Operators</h2>
+     <script>
+        let t1 = 1;
+        document.write(typeof(t1));
+        let t2 = 'a';
+        document.write(typeof(t2));
+        let t3 = "string";
+        document.write(typeof(t3));
+        let ad = [1,2,3];
+        document.write(typeof(ad));
+        let bol = true;
+        document.write(typeof(bol));
+        let nul = null;
+        document.write(typeof(nul));
+        let und;
+        document.write(typeof(und));
+        let sym = Symbol("uni");
+        document.write(typeof(sym));
+        let js = ["heart","of","web"];
+        document.write(js instanceof Object);
+     </script>
+    
+</body>
+</html>

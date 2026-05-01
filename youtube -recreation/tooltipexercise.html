@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <link rel="stylesheet" href="styles/video.css">
+    <title>Document</title>
+    <style>
+        div{
+           font-family: Arial, Helvetica, sans-serif;
+        }
+        .channel-picture{
+            position: relative;
+            
+        }
+        .tooltip{
+            position:absolute;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width:200px;
+            border: none;
+            border-radius: 5px;
+            background-color: white;
+            box-shadow: 1px 1px 5px rgba(0,0,0,0.5);
+            padding:15px 20px 15px 20px;
+            opacity:0;
+            transition:opacity 0.15s;
+            z-index:100;
+            pointer-events: none;
+        }
+        .channel-picture:hover .tooltip{
+            opacity:1;
+        }
+        .col-1{
+            width:80px;
+
+        }
+        .col-1 img{
+            width: 50px;
+            height: 50px;
+            object-fit: cover;
+            border-radius: 25px;
+            margin-right: 10px;
+        }
+        .col-2 .channel-name{
+            font-weight: bold;
+            font-size: 18px;
+            white-space: nowrap;
+            margin-bottom: 5px;
+        }
+        .col-2 .subscription{
+            color: rgb(100,100,100);
+        }
+    </style>
+</head>
+<body>
+    <div class="video-grid">
+    <div class="container">
+        <div class="thumbnail-row">
+    <img class = "img1" src="thumbnail-1.webp" alt="">
+    <div class="video-time">14:20</div>
+</div>
+    <div class="video-info-grid">
+        <div class="channel-picture">
+            <img class="picture-channel" src="channel-1.jpeg" alt="">
+            <div class="tooltip">
+                <div class="col-1">
+                   <img src="channel-1.jpeg" alt="">
+                </div>
+                <div class="col-2">
+                    <div class="channel-name">Marques Brownlee</div>
+                    <div class="subscription">15M subscribers</div>
+                </div>
+           </div>
+        </div>
+        <div class="video-info">
+    <p class="video-title">Talking Tech and AI with
+        Google CEO Sundar Pichai!</p>
+        <p class='video-author'>Marques Browniee &#10003;</p>
+    <p class='video-stats'>3.4M views &#183; 6 months ago</p>
+    </div>
+</div>
+    </div>
+    </div>
+   
+</body>
+</html>

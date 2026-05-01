@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Regular Expression</title>
+</head>
+<body>
+  <script>
+    var k = prompt('Enter valid mail id : ');
+    function email(k){
+      // var p = /^[6-9]\d{2}-?\d{3}-?\d{4}/;
+      var p = /^[a-z,A-Z,0-9][a-z,A-Z,0-9,_,.]*@[a-z]{3,5}\.[a-z]{2,3}$/
+      if(p.test(k)){
+        document.write('Valid mail ID');
+      }
+      else{
+        // document.write('Invalid mail ID');
+        var k = prompt('Enter valid mail id : ');
+        email(k);
+       }
+    }
+    email(k);
+  </script>
+</body>
+</html>

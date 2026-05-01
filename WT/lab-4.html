@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart Calculator</title>
+    <style>
+      label,input{
+        margin-bottom : 10px;
+        font-size: 20px;
+      }
+      h2{
+        font-size: 35px;
+        color: crimson;
+      }
+      button{
+        background-color: mediumseagreen;
+        color: white;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 8px;
+        font-size: 20px;
+
+      }
+     p{
+      font-size: 20px;
+     }
+    
+    </style>
+</head>
+<body>
+    <h1>Shopping Cart Calculator</h1>
+
+    <div>
+        <h2>Item 1</h2>
+        <label for="price1">Price:</label>
+        <input type="number" id="price1" step="0.01"><br>
+        <label for="quantity1">Quantity:</label>
+        <input type="number" id="quantity1"><br>
+    </div>
+
+    <div>
+        <h2>Item 2</h2>
+        <label for="price2">Price:</label>
+        <input type="number" id="price2" step="0.01"><br>
+        <label for="quantity2">Quantity:</label>
+        <input type="number" id="quantity2"><br>
+    </div>
+
+    <div>
+        <h2>Item 3</h2>
+        <label for="price3">Price:</label>
+        <input type="number" id="price3" step="0.01"><br>
+        <label for="quantity3">Quantity:</label>
+        <input type="number" id="quantity3"><br>
+    </div>
+
+    <button onclick="calculateTotal()">Calculate Total</button>
+
+    <h2>Results</h2>
+    <p id="subtotal1"></p>
+    <p id="subtotal2"></p>
+    <p id="subtotal3"></p>
+    <p id="totalCost"></p>
+
+    <!-- <script src="cart.js"></script> -->
+    <script>
+      // app.js
+
+function calculateTotal() {
+    // Capture input values
+    const price1 = parseFloat(document.getElementById('price1').value) || 0;
+    const quantity1 = parseInt(document.getElementById('quantity1').value) || 0;
+    const price2 = parseFloat(document.getElementById('price2').value) || 0;
+    const quantity2 = parseInt(document.getElementById('quantity2').value) || 0;
+    const price3 = parseFloat(document.getElementById('price3').value) || 0;
+    const quantity3 = parseInt(document.getElementById('quantity3').value) || 0;
+
+    // Calculate subtotals
+    const subtotal1 = price1 * quantity1;
+    const subtotal2 = price2 * quantity2;
+    const subtotal3 = price3 * quantity3;
+
+    // Calculate total cost with fixed sales tax rate
+    const salesTaxRate = 0.08; // 8%
+    const totalBeforeTax = subtotal1 + subtotal2 + subtotal3;
+    const totalCost = totalBeforeTax * (1 + salesTaxRate);
+
+    // Display results
+    document.getElementById('subtotal1').innerText = `Subtotal for Item 1: $${subtotal1.toFixed(2)}`;
+    document.getElementById('subtotal2').innerText = `Subtotal for Item 2: $${subtotal2.toFixed(2)}`;
+    document.getElementById('subtotal3').innerText = `Subtotal for Item 3: $${subtotal3.toFixed(2)}`;
+    document.getElementById('totalCost').innerText = `Total Cost (including tax): $${totalCost.toFixed(2)}`;
+}
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document Objects</title>
+</head>
+<body>
+   <h1>My heading</h1>
+   <a href="" id="anchor1">Click here! </a>
+   <a href="" id="anchor2" class="list1">My link</a>
+   <b id="bold">RGUKT NUZVID<span style="display: none;">Campus</span></b>
+   <ul class="list1" id="lists">
+    <li>CSE</li>
+    <li>ECE</li>
+    <li>MEC</li>
+   </ul>
+   <hr>
+   <button onclick="elements()";>Click here</button>
+   <script>
+    console.log(document.getElementById('bold'));
+    console.log(document.getElementById('lists'));
+    console.log(document.getElementById('anchor1'));
+    console.log(document.getElementsByClassName('list1'));
+    console.log(document.getElementsByTagName('a'));
+    console.log(document.getElementById('bold').innerHTML);
+    console.log(document.getElementById('bold').innerText);  
+    console.log(document.getElementById('bold').textContent);
+    // document.getElementById('bold').innerHTML = "<font color='red'>CSE welcomes you!</font>";
+    console.log(document.getElementById('bold').innerText);  
+    //display none content not displaying It will effect the visibility
+    console.log(document.getElementById('bold').textContent);  
+    //display none content also displaying It won't effect the visibility
+    console.log(document.querySelectorAll('.list1'));
+    console.log(document.querySelector('#lists'));
+    function elements(){
+      var j = document.getElementsByTagName('li');
+      // console.log(j);
+      // j.innerHTML = 'hi';  => produces error;
+      var col = ['blue','red','yellow','green','pink','orange','grey','crimson','coral'];
+      let max = col.length-1;
+      let min = 0;
+      for(let i = 0 ; i < j.length ; i++){
+          // console.log(j[i].innerHTML);
+          let k = Math.floor(Math.random()*(max-min)+min);
+          j[i].style.backgroundColor = col[k];
+        }
+    }
+  elements();
+     document.getElementById('bold').style.backgroundColor = 'orange';
+     document.getElementById('bold').style.color = 'white';
+
+
+   </script>
+</body>
+</html>

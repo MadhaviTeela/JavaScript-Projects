@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <base href="" target="_blank">
+  <style>
+    body{
+      height:2000px;
+      /* background-image: url("imagesfolder/bg.jpg");
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position: center; */
+      /* background-attachment: fixed; */
+      background: cadetblue url('imagesfolder/bg2.jpg') no-repeat fixed center right;
+    }
+    h1{
+      color:darkred;
+      font-size: 40px;
+      text-align :center;
+      margin-top :0;
+    }
+    .container{
+      width : 800px;
+      height : 750px;
+      background-color:lightpink;
+      /* background-image: url("imagesfolder/bg2.jpg");
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position: center; */
+      border-style : solid double solid double;
+      border-color: red green;
+      border-width: 5px 10px;
+      border-radius: 50px;
+      padding-left : 20px;
+      padding-right: 10px;
+      padding-top: 20px;
+      /* padding-bottom: 20px; */
+      margin-left : 20px; 
+      margin-bottom : 30px; 
+      margin-top: 25px;
+      /* outline-style:double ;
+      outline-color: black; */
+      /* outline : 5px solid black; */
+      /* margin : auto; */
+      /* overflow : hidden; */
+      /* overflow : scroll; */
+      /* overflow : auto; */
+      /* overflow : visible; */
+      overflow : scroll;
+      /* overflow-x: hidden;
+      overflow-y: auto; */
+      
+
+    }
+    b{
+      font-size:20px;
+      color: rgb(15, 62, 77);
+      text-decoration: underline;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      word-spacing: 5px;
+      text-shadow: 3px 2px 3px  rgb(45,153,184); 
+      /* box-shadow: 3px 2px 3px black; */
+      font-family: 'Courier New', Courier, monospace;
+      font-style: oblique;
+    }
+    .para{
+      color: darkred;
+      /* text-align: justify; */
+      /* text-indent: 20px; */
+      direction : ltr;
+      font-size: 20px;
+    }
+    .para1,.para2{
+      border: 1px solid green;
+      padding: 5px 10px;
+      margin-bottom : 10px;
+      margin-left: inherit;
+    }
+    a{
+      color: white;
+      font-weight :bold;
+      padding: 15px 25px;
+      border : 1px solid;
+      margin-bottom: 20px;
+      background-color: chocolate;
+      font-size: 20px;
+      text-decoration: none;
+      border-radius : 5px;
+    }
+    a:link{
+      color:blue;
+
+    }
+    a:visited{
+      color:bisque;
+    }
+    a:hover{
+      color:darkslategray;
+      background-color: blanchedalmond;
+    }
+    a:active{
+      color: green;
+    }
+    .image{
+      text-align: center;
+      opacity:0.5;
+      transition: opacity 3s;
+    }
+    .image:hover{
+       /* outline: 1px solid red; */
+       opacity : 1.0;
+      color:aqua 
+    }
+    .text-para{
+      height:100px;
+      width:700px;
+      /* background-color: cornflowerblue; */
+      border-radius: 10px;
+       /* opacity: 0.5;  */
+       background: rgba(0, 0, 255, 0.5);
+    }
+    .text-para .para4{
+      font-size: 30px;
+      text-indent: 20px;
+      padding-top: 10px;
+    }
+    .text-para .para4:hover{
+      color: white;
+    }
+  </style>
+</head>
+<body class="bd" link="blue" alink="red" vlink="green">
+  <!--border-style:4/2/3.
+  3-top,bottom,right & left
+border-color-red green(bottom & top,right & left )
+outline-used for debugging
+        to know where the html element is active/focused
+        it doesn't occupy any space but just overlaps over the existing element-->
+        <!--Pseudo classes
+        1)link
+        2)visited
+        3)hover
+        4)active-->
+  <h1>Welcome guys!</h1>
+  <div class="nav">
+    <a href="index.html">Home</a>
+    <a href="wtlab1.html">Signup</a>
+    <a href="#">Nothing</a>
+  </div>
+  <div class="container">
+    <h1>Text and Font Effects</h1>
+    <b>Computer Science and Engineering</b>
+    <p class="para1">Paragraphs are the building blocks of papers.</p>
+    <p class="para2">Paragraphs are the building blocks of papers.</p>
+
+    <p class="para">Paragraphs are the building blocks of papers. Many students define paragraphs in terms of length: a paragraph is a group of at least five sentences, a paragraph is half a page long, etc. In reality, though, the unity and coherence of ideas among sentences is what constitutes a paragraph.</p>
+    
+    
+    <div class="image">
+      <img src="imagesfolder/bg2.jpg" alt="" width="300px" height="250px"></div>
+      <div class="text-para">
+        <p class="para4">Rajiv Gandhi University of Knowledge technologies</p>
+      </div>
+      <p class="para">Paragraphs are the building blocks of papers. Many students define paragraphs in terms of length: a paragraph is a group of at least five sentences, a paragraph is half a page long, etc. In reality, though, the unity and coherence of ideas among sentences is what constitutes a paragraph.</p>
+    </div>
+    
+
+  <div class="container">
+    <h1>Text and Font Effects</h1>
+    <b>Computer Science and Engineering</b>
+    <p class="para">Paragraphs are the building blocks of papers. Many students define paragraphs in terms of length: a paragraph is a group of at least five sentences, a paragraph is half a page long, etc. In reality, though, the unity and coherence of ideas among sentences is what constitutes a paragraph.</p>
+    
+  </div>
+  <div class="container">
+    <h1>Text and Font Effects</h1>
+    <b>Computer Science and Engineering</b>
+    <p class="para">Paragraphs are the building blocks of papers. Many students define paragraphs in terms of length: a paragraph is a group of at least five sentences, a paragraph is half a page long, etc. In reality, though, the unity and coherence of ideas among sentences is what constitutes a paragraph.</p>
+    
+  </div>
+  <!--overflow-hidden
+      scroll-give scroll bar in both directions
+      auto-checks if it is necessary or not
+      visible-allowed to overflow the data(default)-->
+</body>
+</html>

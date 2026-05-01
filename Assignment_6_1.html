@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+    <style>
+        *{
+            background-color: powderblue;
+        }
+        .grid,.grid2{
+            display: grid;
+            grid-template-columns: auto auto auto auto;
+        }
+        .grid2{
+            grid-template-columns: auto auto auto;
+
+        }
+        .container1{
+            width: 100px;
+            height: 190px;
+            border: 2px solid purple;
+            word-wrap: normal;
+        }
+        .container2{
+            width: 100px;
+            height: 210px;
+            border: 2px solid purple;
+            word-wrap: break-word;
+        }
+        .container3{
+            width: 100px;
+            height: 190px;
+            border: 2px solid purple;
+            word-wrap: initial;
+        }
+        .con{
+            word-wrap: break-word;
+        }
+        .container4{
+            width: 100px;
+            height: 210px;
+            border: 2px solid purple;
+            word-wrap: inherit;
+        }
+        h2{
+            background-color: black;
+            color: white;
+            text-align: center;
+        }
+        .cont1,.cont3{
+            width: 200px;
+            height: 100px;
+        }
+        .cont1{
+            border: 2px solid darkgreen;
+            word-break: normal;
+        } 
+        .cont2{
+            width: 150px;
+            height: 150px;
+            border: 2px solid darkgreen;
+            word-break: keep-all;
+        } 
+        .cont3{
+            border: 2px solid darkgreen;
+            word-break: break-all;
+        }    
+         
+    </style>
+</head>
+<body>
+    <h2>Word-wrap property</h2>
+    <div class="grid">
+        <div>
+         <h3 style="color:indigo;">word-wrap:normal</h3>
+         <div class="container1">
+       
+              <div>In the field of paleontology, paleontologistsssssss meticulously study fossils to unravel the secrets of ancient life forms and ecosystems. </div>
+         </div>
+         </div>
+         <div>
+            <h3 style="color:indigo;">word-wrap:break-word</h3>
+            <div class="container2">
+          
+                 <div>In the field of paleontology, paleontologistsssssss meticulously study fossils to unravel the secrets of ancient life forms and ecosystems. </div>
+            </div>
+            </div>
+            <div>
+                <h3 style="color:indigo;">word-wrap:initial</h3>
+                <div class="container3">
+              
+                     <div>In the field of paleontology, paleontologistsssssss meticulously study fossils to unravel the secrets of ancient life forms and ecosystems. </div>
+                </div>
+                </div>
+                <div class="con">
+                    <h3 style="color:indigo;">word-wrap:inherit</h3>
+                    <div class="container4">
+                  
+                         <div>In the field of paleontology, paleontologistsssssss meticulously study fossils to unravel the secrets of ancient life forms and ecosystems. </div>
+                    </div>
+                </div>
+    </div>
+    <h2>Word-break property</h2>
+    <div class="grid2">
+        <div>
+            <h3 style="color: mediumblue;">word-break:normal</h3>
+        <div class="cont1">In the age of information, com-munication has evolved tremen-dously. The Internet has con-nected people from all corners of the globe.</div>
+        </div>
+        <div>
+            <h3 style="color: mediumblue;">word-break:keep-all</h3>
+        <div class="cont2">In the age of information, com-munication has evolved tremen-dously. The Internet has con-nected people from all corners of the globe.</div>
+        </div>
+        <div>
+            <h3 style="color: mediumblue;">word-break:break-all</h3>
+        <div class="cont3">In the age of information, com-munication has evolved tremen-dously. The Internet has con-nected people from all corners of the globe.</div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .flexbox{
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+            border: 1px solid grey;
+            height: 80px;
+        }
+        .div1,.div2{
+            background-color: lightcoral;
+        }
+        .header{
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+            height: 40px;
+            margin-top: 20px;
+            background-color: lightseagreen;
+        }
+        .search input{
+            width:500px;
+            border:none;
+            margin-top:12px;
+            margin-bottom:12px;
+            height : 30px;
+            border-radius: 15px;
+            padding-left: 20px;
+        }
+        .home{
+            
+            font-size: 15px;
+            font-family: Arial, Helvetica, sans-serif;
+            margin-left: 5px;
+        }
+        .download{
+            margin-right: 10px;
+        }
+        .download button{
+            background-color: lightseagreen;
+            color: white;
+            border:1px solid white;
+            border-radius: 3px;
+            padding:8px 15px 8px 15px;
+        }
+        .oliver-design{
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+        }
+        .image img{
+            width: 70px;
+            height: 70px;
+            border-radius: 50px;
+        }
+        .details p{
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 15px;
+            margin-top: 0;
+            margin-bottom: 8px;
+        }
+        .details{
+            margin-left:15px ;
+            margin-right: 50px;
+        }
+        .name{
+            font-weight: bold;
+            
+        }
+        .animal,.pop{
+            color:grey;
+        }
+        button{
+            color: white;
+            background-color: rgb(26, 126, 189);
+            border: none;
+            border-radius: 5px;
+            padding: 10px 15px 10px 15px;
+            font-size: 20px;
+            cursor: pointer;
+        }
+        .nestedfb{
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+        }
+        .ndiv1{
+            width: 100px;
+            background-color: lightpink;
+            display: flex;
+            align-items: center;
+        }
+        .ndiv22{
+
+            background-color: lightblue;
+            width: 200px;
+        }
+        .ndiv1 p{
+            color: white;
+            background-color: black;
+        }
+        .challenge{
+            border:none;
+            box-shadow:1px 1px 5px rgba(0,0,0,0.15);
+            width:500px;
+            padding-top:15px;
+            padding-left: 15px;
+        }
+        .all-inboxes{
+            font-family: Arial, Helvetica, sans-serif;
+            color: rgb(100,100,100);
+            font-size: 13px;
+            margin-bottom: 20px;
+        }
+        .row2{
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+        }
+        .img .cat{
+            width:50px;
+            height:50px;
+            border-radius: 25px;
+        }
+        .challenge-info{
+            margin-left: 15px;
+            flex: 1;
+        }
+        .challenge-info p{
+            margin-top: 0;
+            margin-bottom: 8px;
+        }
+        .promote1{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .promote1 p{
+            font-family: Arial, Helvetica, sans-serif;
+            font-weight: bold;
+            font-size: 15px;
+            
+        }
+        .time{
+            color: rgb(100,100,100);
+            font-size: 14px;
+            font-weight: lighter;
+        }
+        .promote2{
+            font-family: Arial, Helvetica, sans-serif;
+            font-weight: bold;
+            font-size: 14px;
+            
+        }
+        .promote3{
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 14px;
+            color: rgb(100,100,100);
+        }
+       .twitter{
+        display: flex;
+        flex-direction: row;
+        align-items:start;
+        margin-top: 40px;
+        width:420px;
+       }
+       div{
+        font-family: Arial, Helvetica, sans-serif;
+       }
+       .col-1{
+        margin-right: 10px;
+       }
+       .col2{
+        flex:1;
+       }
+       .col-1 .cat-img{
+        width: 80px;
+        height: 80px;
+        border-radius: 40px;
+       }
+      .account-name{
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 18px;
+        font-weight: bold;
+        margin-bottom:5px;
+        margin-right: 5px;
+      }
+    .account-handle{
+        color: rgb(100,100,100);
+    }
+      .web{
+    
+        line-height: 20px;
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: 600;
+        margin-bottom: 15px;
+    
+      }
+      .col2-row1{
+             display: flex;
+             flex-direction: row;
+             margin-bottom: 5px;
+      }
+      .col2-row2{
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        border:1px solid gray;
+        border-radius: 10px;
+       
+       overflow:hidden;
+
+      }
+      .fb2-col1{
+        width: 100px;
+        height:100px;
+        background-color: gray;
+        margin-right: 10px;
+    
+      }
+      .fb2-col2{
+          flex: 1;
+      }
+      .line1{
+        color: rgb(100,100,100);
+        font-family: Arial, Helvetica, sans-serif;
+        font-size:15px ;
+        margin-bottom: 3px;
+        
+      }
+      .line2{
+    
+        font-size:15px;
+        line-height: 22px;
+        font-weight: 600;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+    </style>
+</head>
+<body>
+    <div class="flexbox">
+        <div class="div1">div1</div>
+        <div class="div2">div2</div>
+    </div>
+    <div class="header">
+        <div class="home">
+            Home
+        </div>
+        <div class="search">
+            <input type="text" placeholder="Search">
+        </div>
+        <div class="download">
+            <button>Download</button>
+        </div>
+    </div>
+    <div class="oliver-design">
+        <div class="image">
+            <img src="cat.jpg" alt="">
+        </div>
+        <div class="details">
+            <p class="name">oliver</p>
+            <p class="animal">the cat</p>
+            <p class="pop">Popular</p>
+        </div>
+        <button>Follow</button>
+
+    </div>
+    
+    <div class="oliver-design">
+        <div class="image">
+            <img src="cat.jpg" alt="">
+        </div>
+        <div class="details">
+            <p class="name">oliver</p>
+            <p class="animal">the cat</p>
+            <p class="pop">Popular</p>
+        </div>
+        <button>Follow</button>
+
+    </div>
+    <div class="oliver-design">
+        <div class="image">
+            <img src="cat.jpg" alt="">
+        </div>
+        <div class="details">
+            <p class="name">oliver</p>
+            <p class="animal">the cat</p>
+            <p class="pop">Popular</p>
+        </div>
+        <button>Follow</button>
+
+    </div>
+    
+    <div class="nestedfb">
+        <div class="ndiv1">
+            
+        </div>
+        <div class="ndiv22"></div>
+        
+        <div class="ndiv22">
+
+        </div>
+    </div>
+    <div class="challenge">
+        <div class="all-inboxes">ALL INBOXES</div>
+        <div class = row2>
+            <div class="img">
+                <img  class="cat" src="cat.jpg" alt="">
+            </div>
+            <div class="challenge-info">
+                 <div class="promote1">
+                    <p>Chewy Promotions</p>
+                    <p class="time">4:58 PM</p>
+                </div>
+                 <p class="promote2">Biggest sales of the year!</p>
+                 <p class="promote3">Hey there! We're writing to tell you about our...</p>
+            </div>
+        </div>
+    </div>
+    <div class="twitter">
+        <div class="col-1">
+            <img class="cat-img" src="cat.jpg" alt="">
+        </div>
+        <div class="col-2">
+              <div class="col2-row1">
+                 <div class="account-name">supersimple.dev</div>
+                 <div class="handle-name">@SuperSimpleDev</div>
+                 
+              </div>
+              <div class="web">What is backend web development? A complete overview.New video is up!</div>
+              <div class="col2-row2">
+                  <div class="fb2-col1">
+                       
+                  </div>
+                  <div class="fb2-col2">
+                    <div class="line1">youtube.com</div>
+                    <div class="line2">Backend web development - a complete overview (2021)</div>
+                  </div>
+              </div>
+        </div>
+    </div>
+</body>
+</html>

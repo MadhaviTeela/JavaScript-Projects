@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;900&display=swap');
+          @import url('https://fonts.googleapis.com/css2?family=Foldit&family=Lobster&family=Pacifico&family=Permanent+Marker&family=Playfair&family=Playfair+Display:ital,wght@1,700&family=Rubik+Puddles&family=Satisfy&display=swap');
+
+input {
+  caret-color: red;
+}
+
+body {
+  margin: 0;
+  width: 100vw;
+  height: 100vh;
+  background: #ecf0f3;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+  place-items: center;
+  overflow: hidden;
+  font-family: poppins;
+}
+
+.container {
+  position: relative;
+  width: 350px;
+  height: 600px;
+  border-radius: 20px;
+  padding: 40px;
+  box-sizing: border-box;
+  background: #ecf0f3;
+  box-shadow: 14px 14px 20px #cbced1, -14px -14px 20px white;
+}
+
+.brand-logo {
+  height: 100px;
+  width: 100px;
+  background: url("images/amazon5.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  margin: auto;
+  overflow: hidden;
+  border-radius: 50%; 
+  box-sizing: border-box;
+  box-shadow: 7px 7px 10px #cbced1, -7px -7px 10px white;
+}
+
+.brand-title {
+  margin-top: 10px;
+  font-weight: 900;
+  font-size: 1.8rem;
+  color: black;
+  font-family: Lobster ;
+  letter-spacing: 1px;
+}
+
+.inputs {
+  text-align: left;
+  margin-top: 30px;
+}
+
+label, input, button,.account {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: none;
+  outline: none;
+  box-sizing: border-box;
+}
+
+label {
+  margin-bottom: 4px;
+}
+
+label:nth-of-type(2){
+  margin-top: 12px;
+}
+.account{
+    margin-top: 25px;
+    text-decoration: overline;
+    text-align: center;
+    font-family: Satisfy;
+    font-weight: bold;
+}
+
+input::placeholder {
+  color: gray;
+}
+
+input {
+  background: #ecf0f3;
+  padding: 10px;
+  padding-left: 20px;
+  height: 50px;
+  font-size: 14px;
+  border-radius: 50px;
+  box-shadow: inset 6px 6px 6px #cbced1, inset -6px -6px 6px white;
+}
+
+button,.accre {
+  color: white;
+  margin-top: 20px;
+  background:gray;
+  height: 40px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: 900;
+  box-shadow: 6px 6px 6px #cbced1, -6px -6px 6px white;
+  transition: 0.5s;
+}
+
+button:hover {
+  box-shadow: none;
+  background: darkgrey;
+}
+a{
+    text-decoration: none;
+
+}
+
+/* a {
+  position: absolute;
+  font-size: 8px;
+  bottom: 4px;
+  right: 4px;
+  text-decoration: none;
+  color: black;
+  background: yellow;
+  border-radius: 10px;
+  padding: 2px;
+} */
+
+h1 {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+#para1,#para2{
+    color:red;
+    font-family: cursive;
+    }
+    </style>
+<script>
+    function validate(){
+    var eml=document.myform.email.value;
+    var pwd=document.myform.pwd.value;
+    var decimal=  /^(?=.*\d)(?=.*[a-z])(?=.*[A-Z])(?=.*[^a-zA-Z0-9])(?!.*\s).{8,15}$/;
+
+    if (eml=="" || pwd==""){
+      document.getElementById("para1").innerHTML="Input field should not be blank!:(";
+      document.getElementById("para2").innerHTML="Input field should not be blank!:(";
+      return false;
+    }
+    else if(pwd.length<6){
+        
+        document.getElementById("para2").innerHTML="Password must be at least 6 characters long!:("; 
+        return false;  
+
+    }
+    else if(pwd.length>=6){
+    if(pwd.match(decimal)){
+        return true;
+    }
+    else{
+        document.getElementById("para2").innerHTML="Invalid password \n it must contain atleast one lower letter,upper letter,numeric,special char!:(";
+        return false;
+    }
+   }
+    else{
+      return true;
+      }
+    }
+</script>
+    
+   
+    
+    <!-- </head>
+    
+    <body>
+    <form name="myform" action="http://www.javatpoint.com/javascriptpages/valid.jsp" onsubmit="return validate()" >
+    Number: <input type="text" name="num"><span id="numloc"></span><br/>
+    <input type="submit" value="submit">
+    </form> -->
+    
+</head>
+<body>
+    <div class="container">
+        <div class="brand-logo"></div>
+        <div class="brand-title">amazon</div>
+        <div class="inputs">
+            <form name="myform" onsubmit="return validate()" >
+          <label>EMAIL</label>
+          <input type="email" name="email" placeholder="example@test.com" />
+          <span id="para1"></span>
+          <label>PASSWORD</label>
+          <input type="password" name="pwd" placeholder="Min 6 charaters long" />
+          <span id="para2"></span>
+          <button type="submit">SIGN IN</button>
+          <span class="account">New to Amazon</span>
+          <a class="accre" href="#"><button type="button">Create Your Account</button></a>
+        </form>
+        </div>
+    
+      </div>
+</body>
+</html>

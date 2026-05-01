@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>App</title>
+</head>
+
+<body>
+  <button class="add" onclick="messages++;
+    displayNotification();">Add</button>
+  <button class="remove" onclick="
+    if(messages > 0){
+      messages--;
+      // displayNotification;
+    
+    if(messages === 0){
+      stopNotification();
+    }
+  }">Remove</button>
+  <script>
+    let messages = 2;
+    let intervalId;
+    let isDisplaying;
+    displayNotification();
+
+    function displayNotification() {
+      if (isDisplaying) {
+        return;
+      }
+      isDisplaying = true;
+      intervalId = setInterval(function () {
+        if (document.title === 'App') {
+          document.title = `(${messages}) New messages`;
+        }
+        else {
+          document.title = 'App';
+        }
+      }, 1000);
+    }
+    function stopNotification() {
+      isDisplaying = false;
+      clearInterval(intervalId);
+      document.title = 'App';
+    }
+  </script>
+</body>
+
+</html>

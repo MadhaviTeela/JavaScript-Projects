@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DOM Manipulation</title>
+  <script src="jquery/jquery.js"></script>
+  <style>
+    .k{
+      background-color: bisque;
+      color: crimson;
+      font-size: 30px;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    .j{
+      background-color: bisque;
+      color: crimson;
+      font-size: 30px;
+      font-family: Arial, Helvetica, sans-serif;
+    } 
+  </style>
+</head>
+<body>
+  <h1>JQuery DOM Manipulation Example</h1>
+  <p>Jquery Web Development</p> 
+  <ul>
+    <li>CSE</li>
+    <li>ECE</li>
+    <li>MECH</li>
+  </ul>
+  <p id="p1">Hello World!</p>
+  <a href="https//www.google.com">Link</a><br>
+  Name:<input type="text" id="name"/>
+  <button class="sub">submit</button>
+  <p id="p2" class="j">Hello Universe!</p>
+  <button id="b1">Click here!</button>
+  <script>
+    $(document).ready(function(){
+       $('#b1').click(function(){
+        // $('p').text("Computer Science and Engineering");
+        // alert(j);
+       // $('p').html("<b>Computer Science and Engineering</b>");
+        // alert("Entered value : "+$('#name').val());
+       // $('#name').val('cse');
+        // alert('value set');
+       // $('a').attr('target','_blank' );
+      //  alert($('a').attr('href'));
+      // $('a').removeAttr('href');
+      // $('a').attr({'href':'https//www.google.com','title':"google link"});
+    //   $('ul').before('<h1>List of Branches</h1>');
+    //   $('ul').after('<h1>Branches Completed</h1>');
+    //  $('ul').append('<li>CIVIL</li>');
+    //  $('ul').prepend('<li>EEE</li>');
+    //$('#p2').appendTo('#p1');
+    //$('ul').empty();//only list elements are deleted
+    //$('ul').detach();//including ul deleted
+    //$('p').wrap('<h1>');
+      // $('#p1').prepend('Hi');
+      // $('#p1').prependTo('#p2');
+     //$('p').wrapAll('<i>');
+      // $('p').css('color','red').css('backgroundColor','yellow');
+      // });
+      // $('h1').css({'color':'blue','backgroundColor':'grey','opacity':'0.6','text-shadow':'3px 3px 3px black','border':'5px dashed' });
+      // $('#p1').addClass('k');
+      // $('#p2').removeClass('j');
+      //$('#p1').toggleClass('k');
+
+
+
+
+
+
+     });
+      });
+    
+  
+  </script>
+</body>
+</html>

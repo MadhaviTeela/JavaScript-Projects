@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+</head>
+<style>
+  body{
+    font-family:Arial, Helvetica, sans-serif;
+    padding:10px 20px;
+  }
+  h1{
+    color: crimson;
+  }
+  .count{
+    color: red;
+    font-size: 2rem;
+  }
+    .btn{
+      padding:8px 20px;
+      background-color: navy;
+      color: white;
+      border: none;
+      border-radius: 5px;
+    }
+  
+</style>
+<body>
+  <h1>Popular Cartoons</h1>
+  <div id = 'selected'>
+    <p>Doreomon</p>
+    <p>Motu Patlu</p>
+    <p>Tom and Jerry</p>
+    <p>Chota Bheem</p>
+    <p>Bean</p>
+    <p>Ninja Hatori</p>
+    <p>Sinchan</p>
+
+  </div>
+  <div class="count"></div>
+  <button class="btn">Click here</button>
+    <script>
+      $(document).ready(function(){
+        $('.btn').click(()=>{
+          var c = $('#selected').find('p').length;
+          $('.count').html('Total paragraph elements :'+ c);
+        })
+      });
+    </script>
+</body>
+</html>

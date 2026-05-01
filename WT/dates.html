@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Courgette&family=Kalam&family=Kanit&family=Micro+5&family=Pacifico&family=Permanent+Marker&family=Righteous&family=Roboto:wght@400;700&family=Satisfy&display=swap" rel="stylesheet">
+  <title>Document</title>
+  <style>
+    .clock{
+      /* background-color: orange; */
+      background-color:cornsilk;
+      padding: 0px 16px;
+      border-radius: 5px;
+      box-shadow: 3px 3px 3px rgb(112, 107, 107);
+      font-size: 60px;
+      position: absolute;
+      right: 100px;
+      top:30px;
+      color: brown;
+      font-family: "Micro 5", sans-serif;
+      font-weight: 500;
+      font-style: normal;
+      text-shadow: 3px 3px 3px grey;
+
+    }
+  </style>
+</head>
+<body>
+  <div class="clock" onload="systemTime()"></div>
+
+  <script>
+    // var d = new Date();
+    // var dd = d.getDate();
+    // var mm = d.getMonth();
+    // var yyyy = d.getFullYear();
+    // var date = d + "-"+(mm+1)+"-"+yyyy;
+    // console.log(date);
+    // var dt = prompt('Enter your lucky day');
+    // var arr = ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+    // console.log('Your lucky day is '+arr[dt]);
+
+    // var dat = new Date();
+    // console.log('Today is : '+arr[d.getDay()]);
+
+    // var dob = new Date();
+    // dob.setFullYear(2022,11,15);
+    //You candirectly compare two date objects
+    // if(dob > dat)
+    //    console.log('Enter valid date');
+    // else 
+    //     console.log('OK Valid');
+
+   //Digital clock in webpage(19:57:9 PM)
+   function systemTime(){
+
+  
+        var dc = new Date();
+        var hrs = dc.getHours();
+        var min = dc.getMinutes();
+        var sec = dc.getSeconds();
+        var session = 'PM';
+        if(hrs === 0)
+        {
+          hrs = 12;
+        }
+        if (hrs>12){
+            hrs = hrs - 12;
+            session = 'PM';
+        }
+        hrs = (hrs < 10)?'0'+hrs : hrs;
+        min = (min < 10)?'0'+min : min;
+        sec = (sec < 10)?'0'+sec : sec;
+        var time = hrs+':'+min+':'+sec+' '+session;
+        // document.getElementById('clock').innerText = time;
+        // document.querySelector('.clock').innerHTML = `<span class="hrs">${hrs}</span><span class="min">${min}</span><span class="sec">${sec}</span>`;
+        document.querySelector('.clock').innerHTML = time;
+        // setTimeout(function(){
+        //     systemTime()
+        // },1000);
+        // setTimeout(systemTime,1000);
+       
+  }
+  setInterval(()=>{
+    systemTime();
+  },1000);
+  </script>
+</body>
+</html>

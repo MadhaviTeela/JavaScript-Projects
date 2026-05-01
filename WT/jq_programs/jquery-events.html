@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <script src="jquery/jquery.js"></script>
+</head>
+<body>
+  <form action="" id="myform">
+    Name : <input type="text" id="name" name="n"><br>
+    Gender : <select name="g" id="gender">
+      <option value="male">Male</option>
+      <option value="female">Female</option>
+    </select><br>
+    <input type="submit" value="submit" id="sub">
+  </form>
+  <h1>Header 1</h1>
+  <h2>Header 2</h2>
+  <p id="para">The rainy season changes the atmosphere of the surroundings. The temperature gets lower and the environment becomes cool. The rainfall increases the water level in the rivers and lakes so that animals can use this water for drinking. The soil soaks the rainwater which plants use to convert solar energy into nutrition.</p>
+  <input id="btn1" type="button" value="Button1">
+  <input id="btn2" type="button" value="Button2">
+
+  <!--Mouse Events
+      1.click
+      2.dblclick
+      3.mouseenter
+      4.mouseleave-->
+      <!--EventListeners
+      single Instance-multiple operations
+        on()-->
+      <script>
+       $(document).ready(function(){
+         // $('#btn1').click(function(e){
+            // alert('Button1 Clicked');
+            // $('h1').css('color','red');
+            // $('#para').show();
+            // $('#para').toggle();
+           // console.log(e);
+
+         // });
+         // $('#btn2').click(function(){
+            // alert('Button2 Clicked');
+         //   $('h2').css('color','blue').css('background-color','grey').slideUp(2000);
+
+         // });
+         // $('#btn1').dblclick(function(){
+            // $('#para').hide();
+          //  $('#para').hide();
+
+         // });
+          // $('#btn2').hover(function(){
+          //  $('h2').css('color','blue');
+
+          // });
+          // $('#btn2').mouseenter(function(){
+          //  $('h2').css('color','brown');
+
+          // });
+          // $('#btn2').mouseleave(function(){
+          //  $('h2').css('color','yellow');
+
+          // });
+        //   $('#name').focus(function(){
+        //     alert('Cursor is Focused');
+        //   });
+        //   $('#name').blur(function(){
+        //     alert('Cursor is deFocused');
+            
+        // });
+        // $('#name').keyup(function(){
+        //   alert('keyup operation performed');
+        // })
+        // $('#gender').change(function(){
+        //   alert('changing the gender');
+        // });
+        // $('#sub').submit(function(){
+        //   confirm('Do you want to submit?');
+        // });
+
+      //  $('#btn1').click(function(e){
+      //       alert('Button Clicked');
+      //  })
+      //  $('#btn1').on('click',function(e){
+      //       alert('Button Clicked');
+             
+      //  });
+     
+      $('#btn1').on({
+        mouseenter:function(){
+          alert('Mouse enter');
+        },
+        mouseleave:function(){
+          alert('Mouse leave');
+        },
+        click:function(){
+          alert('Button clicked');
+        }
+      })
+
+      });
+        
+      </script>
+</body>
+</html>

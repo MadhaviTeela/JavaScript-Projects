@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<style>
+  body{
+    background-color: orange;
+  }
+  .parent{
+    display: flex;
+    background-color: orange;
+    padding: 20px;
+    border: 3px solid red;
+    margin: 20px;
+  }
+  .child{
+    background-color: violet;
+    border: 1.5px dashed;
+  }
+  .child:nth-child(1){
+    order:20px;
+  }
+  .container{
+    display: flex;
+     margin: 5px;
+     padding : 30px;
+     height: 600px; 
+     background-color: white;
+     /* flex-direction: row;
+     flex-wrap: wrap; */
+     /* flex-flow: cloumn wrap; */
+     flex-direction: row;
+     /* flex-wrap: wrap;  */
+     align-items: center; 
+     /* align-content: flex-end; */
+     justify-content: center;
+     
+  }
+  .flex-item1{
+    margin: 5px;
+    background-color: violet;
+    width: 100px; 
+    flex:4 3 50px;
+  }
+  .flex-item2{
+    margin: 5px;
+    background-color: indigo;
+    width: 200px;
+    height: 200px;
+    flex-grow : 1;
+  }
+  .flex-item3{
+    margin: 5px;
+    background-color: blue;
+  }
+  .flex-item4{
+    margin: 5px;
+    background-color: green;
+  }
+  .flex-item5{
+    margin: 5px;
+    background-color: yellow;
+    width: 200px;
+    order : 2;
+    flex-shrink: 3;
+    flex-basis: 100px;
+    align-self:flex-start;
+
+  }
+  .flex-item6{
+    margin: 5px;
+    background-color: orange;
+    width: 150px;
+
+  }
+  .flex-item7{
+    margin: 5px;
+    background-color: red;
+    width: 200px;
+  }
+  .top-nav{
+    background-color: black;
+
+  }
+  .top-nav ul{
+    list-style-type: none;
+    padding:10px;
+    margin:10px;
+    display: flex;
+    /* flex-direction: row-reverse; */
+    font-family:'Courier New', Courier, monospace;
+    justify-content: space-around;
+  }
+  .top-nav li{
+    text-align: center;
+    border-radius: 5px;
+    padding:10px; 
+  }
+  .top-nav li a{
+       text-decoration: none;
+       color: white;
+       margin:15px;
+       padding:10px;
+       
+  }
+  .top-nav li:hover{
+    background-color: #555;
+  }
+  @media screen and (max-width:600px){
+     .top-nav ul{
+      display: flex;
+      flex-direction: column;
+     }
+  }
+</style>
+<body>
+  <nav class="top-nav">
+    <div class="nav-links">
+      <ul>
+      <li class="active"><a href="http://www.rguktn.ac.in" >Nuzvid</a></li>
+     <li><a href="http://www.rguktsklm.ac.in">Sklm</a></li> 
+      <li><a href="http://www.rguktrkv.ac.in">RK Valley</a></li>
+      <li><a href="http://www.rguktong.ac.in">Ongole</a></li>
+    
+      <!-- <li><a href="http://www.rguktsklm.ac.in">Sklm</a></li> 
+      <li><a href="http://www.rguktrkv.ac.in">RK Valley</a></li>
+      <li><a href="http://www.rguktong.ac.in">Ongole</a></li> -->
+     
+    </ul>
+      <!-- <input type="text" class="search-bar" name="search" placeholder="search"> -->
+    </div>
+  </nav>
+  <div class="container">
+    <div class="flex-item1">Flex Item 1</div>
+    <div class="flex-item2">Flex Item 2</div>
+    <div class="flex-item3">Flex Item 3</div>
+    <div class="flex-item4">Flex Item 4</div>
+    <div class="flex-item5">Flex Item 5</div>
+    <div class="flex-item6">Flex Item 6</div>
+    <div class="flex-item7">Flex Item 7</div>
+
+  </div>
+  <!--flex-container-contains some data
+  flex-items-child items
+flex-direction
+flex-wrap:no-wrap(default)
+          wrap
+          wrap-reverse
+flex-flow:(shorthand) f-dir,f-wrap
+align-items:position of all items respect to the cross-axis
+stretch
+center
+flex-start
+flex-end
+baseline-->
+</body>
+</html>
